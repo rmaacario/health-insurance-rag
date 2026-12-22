@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Insurance Assistant</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 20px;
+            height: calc(100vh - 40px);
+        }
+        .sidebar {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+        }
+        .main-content {
+            background: white;
+            border-radius: 20px;
+            padding: 0;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        h1 {
+            color: #2d3436;
+            margin-bottom: 10px;
+            font-size: 24px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        h1 i {
+            color: #667eea;
+        }
+        h2 {
+            color: #636e72;
+            font-size: 16px;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section-title {
+            font-size: 14px;
+            color: #667eea;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        .upload-area {
+            border: 2px dashed #dfe6e9;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-bottom: 20px;
+        }
+        .upload-area:hover {
+            border-color: #667eea;
+            background: #f8f9fa;
+        }
+        .upload-icon {
+            font-size: 40px;
+            color: #a29bfe;
+            margin-bottom: 10px;
+        }
+        .upload-text {
+            color: #636e72;
+            font-size: 14px;
+        }
+        .upload-text strong {
+            color: #667eea;
+        }
+        #pdfFile {
+            display: none;
+        }
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none !important;
+        }
+        .btn-secondary {
+            background: #dfe6e9;
+            color: #2d3436;
+        }
+        .btn-secondary:hover {
+            background: #b2bec3;
+            box-shadow: 0 10px 20px rgba(178, 190, 195, 0.3);
+        }
+        .status-card {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+        }
+        .status-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        .status-label {
+            color: #636e72;
+        }
+        .status-value {
+            color: #2d3436;
+            font-weight: 600;
+        }
+        .chat-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 20px 20px 0 0;
+        }
+        .chat-header h1 {
+            color: white;
+            margin-bottom: 5px;
+        }
+        .chat-header h2 {
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 0;
+        }
+        .chat-messages {
+            flex: 1;
+            padding: 25px;
+            overflow-y: auto;
+            background: #f8f9fa;
+        }
+        .message {
+            display: flex;
+            margin-bottom: 20px;
+            animation: fadeIn 0.3s ease;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .message-user {
+            justify-content: flex-end;
+        }
+        .message-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+        .user-avatar {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .bot-avatar {
+            background: #00b894;
+            color: white;
+        }
+        .message-content {
+            max-width: 70%;
+            padding: 15px;
+            border-radius: 18px;
+            margin: 0 10px;
+            line-height: 1.5;
+        }
+        .user-content {
+            background: #667eea;
+            color: white;
+            border-radius: 18px 18px 4px 18px;
+        }
+        .bot-content {
+            background: white;
+            color: #2d3436;
+            border-radius: 18px 18px 18px 4px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .chat-input-area {
+            padding: 25px;
+            border-top: 1px solid #dfe6e9;
+            background: white;
+        }
+        .input-group {
+            display: flex;
+            gap: 10px;
+        }
+        #questionInput {
+            flex: 1;
+            padding: 15px 20px;
+            border: 2px solid #dfe6e9;
+            border-radius: 12px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+        #questionInput:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        #askBtn {
+            width: auto;
+            padding: 15px 30px;
+        }
+        .typing-indicator {
+            display: none;
+            padding: 15px;
+            background: white;
+            border-radius: 18px 18px 18px 4px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            width: fit-content;
+            margin-bottom: 20px;
+        }
+        .typing-dots {
+            display: flex;
+            gap: 4px;
+        }
+        .typing-dots span {
+            width: 8px;
+            height: 8px;
+            background: #b2bec3;
+            border-radius: 50%;
+            animation: typing 1.4s infinite;
+        }
+        .typing-dots span:nth-child(2) { animation-delay: 0.2s; }
+        .typing-dots span:nth-child(3) { animation-delay: 0.4s; }
+        @keyframes typing {
+            0%, 60%, 100% { transform: translateY(0); }
+            30% { transform: translateY(-10px); }
+        }
+        .sources-panel {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .source-item {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            border-left: 4px solid #667eea;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .output {
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 10px;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+            border-left: 4px solid #28a745;
+        }
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            border-left: 4px solid #dc3545;
+        }
+        .info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border-left: 4px solid #17a2b8;
+        }
+        .progress-bar {
+            height: 4px;
+            background: #dfe6e9;
+            border-radius: 2px;
+            margin-top: 10px;
+            overflow: hidden;
+        }
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+        @media (max-width: 900px) {
+            .container {
+                grid-template-columns: 1fr;
+                height: auto;
+            }
+            .sidebar {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h1><i class="fas fa-stethoscope"></i> Insurance Assistant</h1>
+            <h2>Upload PDFs and ask questions about benefits</h2>
+
+            <div class="section">
+                <div class="section-title">Upload Documents</div>
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <div class="upload-text">
+                        <strong>Click to upload</strong> or drag and drop
+                    </div>
+                    <div class="upload-text" style="font-size: 12px; margin-top: 5px;">
+                        PDF files only
+                    </div>
+                </div>
+                <input type="file" id="pdfFile" accept=".pdf" style="display: none;">
+                <button id="uploadBtn" class="btn">
+                    <i class="fas fa-upload"></i> Upload & Process
+                </button>
+                <div id="uploadResult" class="output"></div>
+                <div class="progress-bar">
+                    <div id="uploadProgress" class="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">System Status</div>
+                <div class="status-card">
+                    <div class="status-item">
+                        <span class="status-label">Chunks Indexed:</span>
+                        <span id="chunkCount" class="status-value">0</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="status-label">Chunk Size:</span>
+                        <span id="chunkSize" class="status-value">1000 chars</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="status-label">LLM Status:</span>
+                        <span id="modelStatus" class="status-value">Ready</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="status-label">Retrieval K:</span>
+                        <span id="retrievalK" class="status-value">5 chunks</span>
+                    </div>
+                </div>
+                <button onclick="clearVectorStore()" class="btn btn-secondary">
+                    <i class="fas fa-trash"></i> Clear All Documents
+                </button>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Recent Sources</div>
+                <div id="sourcesPanel" class="sources-panel">
+                    <div class="source-item">No sources retrieved yet</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="chat-header">
+                <h1><i class="fas fa-comments" style="color: #7bed9f;"></i> Insurance Chat</h1>
+                <h2>Ask questions about your insurance benefits and coverage</h2>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message">
+                    <div class="message-avatar bot-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content bot-content">
+                        Hello! I'm your Insurance Assistant. Upload insurance PDFs and ask me questions about benefits, coverage, deductibles, and more!
+                    </div>
+                </div>
+            </div>
+
+            <div class="typing-indicator" id="typingIndicator">
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="input-group">
+                    <input type="text" id="questionInput" placeholder="Ask about coverage, costs, limitations...">
+                    <button id="askBtn" class="btn">
+                        <i class="fas fa-paper-plane"></i> Send
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // State
+        let chatHistory = [];
+        let droppedFile = null;
+
+        // Refresh the status panel
+        async function updateStatus() {
+            try {
+                const response = await fetch('/status');
+                const data = await response.json();
+                document.getElementById('chunkCount').textContent = data.chunks_indexed;
+                document.getElementById('chunkSize').textContent = data.chunk_size + ' chars';
+                document.getElementById('modelStatus').textContent = data.llm_status;
+                document.getElementById('retrievalK').textContent = data.retrieval_k + ' chunks';
+            } catch (error) {
+                console.error('Status update failed:', error);
+            }
+        }
+
+        // Upload a PDF
+        async function uploadPdf() {
+            const fileInput = document.getElementById('pdfFile');
+            const uploadBtn = document.getElementById('uploadBtn');
+            const resultDiv = document.getElementById('uploadResult');
+            const progressBar = document.getElementById('uploadProgress');
+
+            const file = droppedFile || fileInput.files[0];
+            if (!file) {
+                showMessage('error', 'Please select a PDF file first.');
+                return;
+            }
+
+            uploadBtn.disabled = true;
+            uploadBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+            progressBar.style.width = '25%';
+
+            const formData = new FormData();
+            formData.append('file', file);
+
+            try {
+                const response = await fetch('/ingest/pdf', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                progressBar.style.width = '75%';
+                const data = await response.json();
+
+                if (response.ok) {
+                    showMessage('success', `Upload successful! Added ${data.chunks_added} chunks. Total: ${data.total_chunks}`);
+                    progressBar.style.width = '100%';
+                    addMessage('assistant', `I've successfully processed "${data.filename}"! I found ${data.chunks_added} important sections. You can now ask me questions about this document.`);
+                } else {
+                    showMessage('error', `Upload failed: ${data.detail}`);
+                    progressBar.style.width = '0%';
+                }
+            } catch (error) {
+                showMessage('error', `Network error: ${error.message}`);
+                progressBar.style.width = '0%';
+            } finally {
+                uploadBtn.disabled = false;
+                uploadBtn.innerHTML = '<i class="fas fa-upload"></i> Upload & Process';
+                fileInput.value = '';
+                droppedFile = null;
+                updateStatus();
+                setTimeout(() => { progressBar.style.width = '0%'; }, 2000);
+            }
+        }
+
+        // Ask a question
+        async function askQuestion() {
+            const questionInput = document.getElementById('questionInput');
+            const askBtn = document.getElementById('askBtn');
+            const typingIndicator = document.getElementById('typingIndicator');
+
+            const question = questionInput.value.trim();
+            if (!question) {
+                showMessage('error', 'Please enter a question.');
+                return;
+            }
+
+            addMessage('user', question);
+            questionInput.value = '';
+            askBtn.disabled = true;
+            typingIndicator.style.display = 'block';
+            typingIndicator.scrollIntoView({ behavior: 'smooth' });
+
+            try {
+                const response = await fetch('/query', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ question: question })
+                });
+
+                const data = await response.json();
+                typingIndicator.style.display = 'none';
+
+                if (response.ok) {
+                    addMessage('assistant', data.answer);
+                    updateSources(data.sources || []);
+                    showMessage('info', `Retrieved ${data.retrieved_chunks} chunks`);
+                } else {
+                    addMessage('assistant', `Sorry, I encountered an error: ${data.detail || 'Unknown error'}`);
+                }
+            } catch (error) {
+                typingIndicator.style.display = 'none';
+                addMessage('assistant', `Network error: ${error.message}`);
+            } finally {
+                askBtn.disabled = false;
+                updateStatus();
+            }
+        }
+
+        // Clear the index
+        async function clearVectorStore() {
+            if (!confirm('Are you sure you want to clear all indexed documents?')) {
+                return;
+            }
+
+            try {
+                const response = await fetch('/clear', { method: 'POST' });
+                const data = await response.json();
+
+                if (response.ok) {
+                    showMessage('success', 'All documents cleared!');
+                    addMessage('assistant', "I've cleared all indexed documents. Please upload new PDFs to continue.");
+                    document.getElementById('sourcesPanel').innerHTML = '<div class="source-item">No sources retrieved yet</div>';
+                } else {
+                    showMessage('error', `Error: ${data.detail}`);
+                }
+            } catch (error) {
+                showMessage('error', `Network error: ${error.message}`);
+            } finally {
+                updateStatus();
+            }
+        }
+
+        // Helpers
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        function addMessage(role, rawContent) {
+            const content = escapeHtml(rawContent);
+            const chatMessages = document.getElementById('chatMessages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message message-${role}`;
+
+            if (role === 'user') {
+                messageDiv.innerHTML = `
+                    <div class="message-content user-content">${content}</div>
+                    <div class="message-avatar user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                `;
+            } else {
+                messageDiv.innerHTML = `
+                    <div class="message-avatar bot-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content bot-content">${content}</div>
+                `;
+            }
+
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+            chatHistory.push({ role, content });
+        }
+
+        function showMessage(type, message) {
+            const resultDiv = document.getElementById('uploadResult');
+            resultDiv.className = `output ${type}`;
+            resultDiv.textContent = message;
+            setTimeout(() => {
+                resultDiv.innerHTML = '';
+                resultDiv.className = 'output';
+            }, 5000);
+        }
+
+        function updateSources(sources) {
+            const sourcesPanel = document.getElementById('sourcesPanel');
+            if (!sources || sources.length === 0) {
+                sourcesPanel.innerHTML = '<div class="source-item">No sources retrieved</div>';
+                return;
+            }
+
+            let sourcesHTML = '';
+            sources.slice(0, 3).forEach((source, idx) => {
+                const preview = escapeHtml(source.content_preview || 'No preview available');
+                sourcesHTML += `
+                    <div class="source-item">
+                        <strong>Source ${idx + 1}: ${escapeHtml(source.source || '')}</strong><br>
+                        ${preview.length > 150 ? preview.substring(0, 150) + '...' : preview}
+                    </div>
+                `;
+            });
+
+            sourcesPanel.innerHTML = sourcesHTML;
+        }
+
+        // Wire up events
+        document.addEventListener('DOMContentLoaded', () => {
+            updateStatus();
+
+            const uploadBtn = document.getElementById('uploadBtn');
+            const askBtn = document.getElementById('askBtn');
+            const uploadArea = document.getElementById('uploadArea');
+            const pdfFile = document.getElementById('pdfFile');
+            const questionInput = document.getElementById('questionInput');
+
+            // Buttons and input
+            uploadBtn.onclick = uploadPdf;
+            askBtn.onclick = askQuestion;
+
+            questionInput.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter') askQuestion();
+            });
+
+            pdfFile.addEventListener('change', (e) => {
+                if (e.target.files.length > 0) {
+                    document.getElementById('uploadResult').textContent = `Selected: ${e.target.files[0].name}`;
+                }
+            });
+
+            uploadArea.addEventListener('click', () => {
+                pdfFile.click();
+            });
+
+            uploadArea.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                uploadArea.style.borderColor = '#667eea';
+            });
+
+            uploadArea.addEventListener('dragleave', () => {
+                uploadArea.style.borderColor = '#dfe6e9';
+            });
+
+            uploadArea.addEventListener('drop', (e) => {
+                e.preventDefault();
+                uploadArea.style.borderColor = '#dfe6e9';
+                if (e.dataTransfer.files.length > 0) {
+                    pdfFile.files = e.dataTransfer.files;
+                    droppedFile = e.dataTransfer.files[0];
+                    document.getElementById('uploadResult').textContent = `Selected: ${e.dataTransfer.files[0].name}`;
+                }
+            });
+        });
+
+        // Used by inline handlers
+        window.uploadPdf = uploadPdf;
+        window.askQuestion = askQuestion;
+        window.clearVectorStore = clearVectorStore;
+    </script>
+
+</body>
+</html>
