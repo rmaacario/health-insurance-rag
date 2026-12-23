@@ -28,9 +28,15 @@ def home():
     return FileResponse(Path(__file__).parent / "static" / "index.html")
 
 
+@app.get("/sample.pdf", include_in_schema=False)
+def sample():
+    return FileResponse(Path(__file__).parent.parent / "examples" / "plan.pdf")
+
+
 @app.get("/status")
 def status():
     return {
+        "documents": store.sources(),
         "chunks_indexed": store.count(),
         "chunk_size": config.CHUNK_SIZE,
         "retrieval_k": config.RETRIEVAL_K,

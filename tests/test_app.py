@@ -63,6 +63,9 @@ def test_upload_ask_and_clear(client):
     answer = client.post("/query", json={"question": "Family deductible?"}).json()
     assert answer["answer"] == "$1,500 per family."
     assert answer["sources"][0]["source"] == "plan.pdf"
+    assert answer["evidence"]
+    assert any(answer["evidence"] in source["content"] for source in answer["sources"])
+    assert client.get("/status").json()["documents"] == ["plan.pdf"]
     assert "Family deductible?" in main.assistant.llm.prompt
     client.post("/clear")
     assert client.get("/status").json()["chunks_indexed"] == 0
@@ -79,11 +82,18 @@ def test_bad_requests(client):
     assert client.post("/ingest/pdf", files={"file": ("a.pdf", b"x")}).status_code == 400
     assert client.post("/query", json={"question": "Hi?"}).status_code == 400
     assert client.get("/").status_code == 200
+    assert client.get("/sample.pdf").status_code == 200
 
 
 def test_no_documents_means_no_answer(tmp_path):
     store = VectorStore(str(tmp_path), DeterministicFakeEmbedding(size=32))
     assert Assistant(store, FakeLLM()).ask("Anything?")["answer"] == NO_ANSWER
+
+
+def test_no_evidence_without_an_answer(client):
+    documents = chunk_markdown("# A\n\nCosts $5.", "a.pdf")
+    assert main.assistant.find_evidence(NO_ANSWER, documents) == ""
+    assert main.assistant.find_evidence("It costs $5.", documents) == "Costs $5."
 
 
 def test_example_questions_are_valid():

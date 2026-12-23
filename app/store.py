@@ -42,6 +42,12 @@ class VectorStore:
     def count(self) -> int:
         return self.index.index.ntotal if self.index else 0
 
+    def sources(self) -> List[str]:
+        if self.index is None:
+            return []
+        ids = self.index.index_to_docstore_id.values()
+        return sorted({self.index.docstore.search(i).metadata["source"] for i in ids})
+
     def clear(self) -> None:
         self.index = None
         shutil.rmtree(self.path, ignore_errors=True)
