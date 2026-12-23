@@ -2,7 +2,9 @@
 
 Upload the PDF of a health plan and ask questions about costs, coverage and exclusions. The assistant answers from the document and shows the passages it used.
 
-![A plan loaded in the assistant, with suggested questions](docs/plan-loaded.png)
+![The assistant answers when the emergency room fee is waived and highlights the sentence in the plan](docs/answer.png)
+
+*A real answer about the sample plan. This one was written by NVIDIA Nemotron 3.5 Lightning, through OpenRouter.*
 
 Built with Python, FastAPI, LangChain, FAISS and GPT-4o-mini.
 
@@ -26,6 +28,18 @@ uvicorn app.main:app
 ```
 
 Open http://localhost:8000 and click **Try the sample plan**. It loads `examples/plan.pdf`, a made-up plan. You can also upload your own PDF.
+
+### Use another model
+
+The app works with services that follow the OpenAI API. OpenRouter, for example, has free models. Put this in `.env`:
+
+```bash
+OPENAI_API_KEY=your-openrouter-key
+OPENAI_BASE_URL=https://openrouter.ai/api/v1
+OPENAI_MODEL=nvidia/nemotron-3.5-lightning:free
+```
+
+Free models have usage limits and are sometimes busy.
 
 ## Test and evaluate
 
