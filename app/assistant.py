@@ -4,9 +4,9 @@ from typing import List
 import nltk
 import numpy as np
 from langchain_core.documents import Document
-from langchain_openai import ChatOpenAI
 
 from app import config
+from app.llm import build_llm
 from app.store import VectorStore
 
 NO_ANSWER = "I don't have enough information to answer that question."
@@ -33,9 +33,7 @@ class Assistant:
     @property
     def llm(self):
         if self._llm is None:  # created on first use, so the app starts without a key
-            self._llm = ChatOpenAI(
-                model=config.OPENAI_MODEL, temperature=0, timeout=60, max_retries=3
-            )
+            self._llm = build_llm(config.LLM_MODEL)
         return self._llm
 
     def find_evidence(self, answer: str, documents: List[Document]) -> str:
@@ -66,7 +64,7 @@ class Assistant:
             context="\n\n---\n\n".join(d.page_content for d in documents),
             question=question,
         )
-        answer = self.llm.invoke(prompt).content.strip()
+        answer = self.llm.invoke(prompt).text.strip()
         return {
             "answer": answer,
             "evidence": self.find_evidence(answer, documents),

@@ -1,14 +1,17 @@
 import json
-from types import SimpleNamespace
 
 import pytest
 from fastapi.testclient import TestClient
 from langchain_core.embeddings import DeterministicFakeEmbedding
+from langchain_core.messages import AIMessage
+from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_openai import ChatOpenAI
 
 import app.main as main
-from app import config
+from app import config, evaluate
 from app.assistant import NO_ANSWER, Assistant
 from app.chunker import chunk_markdown, split_sentences
+from app.llm import build_llm
 from app.pdf import pdf_to_markdown
 from app.store import VectorStore
 
@@ -18,7 +21,7 @@ PLAN = "examples/plan.pdf"
 class FakeLLM:
     def invoke(self, prompt):
         self.prompt = prompt
-        return SimpleNamespace(content=" $1,500 per family. ")
+        return AIMessage(" $1,500 per family. ")
 
 
 @pytest.fixture
@@ -99,3 +102,29 @@ def test_no_evidence_without_an_answer(client):
 def test_example_questions_are_valid():
     with open("examples/questions.jsonl") as f:
         assert all({"question", "answer"} <= json.loads(line).keys() for line in f)
+
+
+def test_model_name_chooses_the_provider(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "test")
+    monkeypatch.setenv("OPENAI_API_KEY", "test")
+    assert isinstance(build_llm("gemini-3.5-flash-lite"), ChatGoogleGenerativeAI)
+    assert isinstance(build_llm("gpt-4o-mini"), ChatOpenAI)
+    assert isinstance(build_llm("google/gemini-3.5-flash-lite"), ChatOpenAI)
+
+
+def test_answers_can_come_in_blocks(client):
+    blocks = [{"type": "text", "text": "It costs "}, {"type": "text", "text": "$25."}]
+    main.assistant._llm = type("Blocks", (), {"invoke": lambda self, _: AIMessage(blocks)})()
+    with open(PLAN, "rb") as f:
+        client.post("/ingest/pdf", files={"file": ("plan.pdf", f)})
+    assert client.post("/query", json={"question": "Visit?"}).json()["answer"] == "It costs $25."
+
+
+def test_evaluation_compares_models(monkeypatch, capsys):
+    monkeypatch.setattr(evaluate, "build_llm", lambda model: FakeLLM())
+    monkeypatch.setattr(
+        evaluate, "VectorStore", lambda path: VectorStore(path, DeterministicFakeEmbedding(size=32))
+    )
+    evaluate.main(PLAN, "examples/questions.jsonl", "model-a", "model-b")
+    output = capsys.readouterr().out
+    assert "model-a: accuracy" in output and "model-b: accuracy" in output

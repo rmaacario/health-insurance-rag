@@ -1,6 +1,8 @@
 """Score answers against a JSONL file of {"question", "answer"} records.
 
-Usage: python -m app.evaluate examples/plan.pdf examples/questions.jsonl
+Usage: python -m app.evaluate examples/plan.pdf examples/questions.jsonl [model ...]
+
+With more than one model, each one answers the same questions from the same index.
 """
 import json
 import sys
@@ -10,8 +12,10 @@ from statistics import mean
 import nltk
 import numpy as np
 
+from app import config
 from app.assistant import Assistant
 from app.chunker import chunk_markdown
+from app.llm import build_llm
 from app.pdf import pdf_to_markdown
 from app.store import VectorStore
 
@@ -40,24 +44,35 @@ def score(embeddings, answer: str, expected: str, passages: list) -> dict:
     }
 
 
-def main(pdf: str, questions: str) -> None:
+def evaluate(assistant: Assistant, records: list) -> dict:
+    """Ask every question, print the answers and return the mean of each score."""
+    scores = []
+    for record in records:
+        result = assistant.ask(record["question"])
+        passages = [s["content"] for s in result["sources"]]
+        embeddings = assistant.store.embeddings
+        scores.append(score(embeddings, result["answer"], record["answer"], passages))
+        print(f"{scores[-1]['accuracy']:.2f}  {scores[-1]['groundedness']:.2f}  {record['question']}")
+        print(f"            {result['answer']}")
+    return {metric: mean(s[metric] for s in scores) for metric in ("accuracy", "groundedness")}
+
+
+def main(pdf: str, questions: str, *models: str) -> None:
     with open(questions, encoding="utf-8") as f:
         records = [json.loads(line) for line in f if line.strip()]
+    results = {}
     with tempfile.TemporaryDirectory() as folder:
         store = VectorStore(path=folder)
         store.add(chunk_markdown(pdf_to_markdown(pdf), source=pdf))
-        assistant = Assistant(store)
-        scores = []
-        for record in records:
-            result = assistant.ask(record["question"])
-            passages = [s["content"] for s in result["sources"]]
-            scores.append(score(store.embeddings, result["answer"], record["answer"], passages))
-            print(f"{scores[-1]['accuracy']:.2f}  {scores[-1]['groundedness']:.2f}  {record['question']}")
-    for metric in ("accuracy", "groundedness"):
-        print(f"{metric}: {mean(s[metric] for s in scores):.3f} ({len(scores)} questions)")
+        for model in models or [config.LLM_MODEL]:
+            print(f"\n{model}")
+            results[model] = evaluate(Assistant(store, build_llm(model)), records)
+    print(f"\nMean of {len(records)} questions")
+    for model, means in results.items():
+        print(f"{model}: accuracy {means['accuracy']:.3f}, groundedness {means['groundedness']:.3f}")
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3:
+    if len(sys.argv) < 3:
         sys.exit(__doc__)
     main(*sys.argv[1:])

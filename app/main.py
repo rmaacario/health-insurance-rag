@@ -40,7 +40,7 @@ def status():
         "chunks_indexed": store.count(),
         "chunk_size": config.CHUNK_SIZE,
         "retrieval_k": config.RETRIEVAL_K,
-        "llm_status": config.OPENAI_MODEL,
+        "llm_status": config.LLM_MODEL,
     }
 
 
@@ -74,7 +74,7 @@ def query(body: Question):
         return assistant.ask(body.question)
     except Exception:
         logger.exception("Query failed")
-        raise HTTPException(502, "The language model request failed. Check OPENAI_API_KEY.")
+        raise HTTPException(502, "The language model request failed. Check the API key of the model you chose.")
 
 
 @app.post("/clear")
