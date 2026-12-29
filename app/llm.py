@@ -8,5 +8,5 @@ def build_llm(model: str) -> BaseChatModel:
     """Names that start with "gemini-" go to Google. The rest use the OpenAI API."""
     if model.startswith("gemini-"):
         # Google advises keeping the default temperature for Gemini 3 and later
-        return ChatGoogleGenerativeAI(model=model, timeout=60, max_retries=3)
-    return ChatOpenAI(model=model, temperature=0, timeout=60, max_retries=3)
+        return ChatGoogleGenerativeAI(model=model, timeout=30, max_retries=2)
+    return ChatOpenAI(model=model, temperature=0, timeout=30, max_retries=2)

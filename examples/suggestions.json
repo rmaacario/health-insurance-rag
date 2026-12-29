@@ -1,0 +1,1761 @@
+{
+ "bronze.pdf": {
+  "What is the yearly deductible per person?": {
+   "answer": "Under the Riverside Bronze Plan, the yearly deductible is $3,000 per person.",
+   "claims": [
+    {
+     "text": "Under the Riverside Bronze Plan, the yearly deductible is $3,000 per person.",
+     "quote": "The yearly deductible is $3,000 per person and $6,000 per family.",
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Deductible",
+     "page": 1
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $3,000 per person and $6,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 30% of the hospital cost after the deductible."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $8,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $45. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Vision",
+     "page": 2,
+     "text": "One eye exam a year is covered in full. Adult glasses are not covered."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Physical Therapy",
+     "page": 2,
+     "text": "The plan covers up to 20 physical therapy sessions a year. More sessions need prior authorization."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $20 for a 30-day supply. Brand-name drugs cost $80 for a 30-day supply. For specialty drugs, the member pays 50% of the cost and needs prior authorization."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $45. A specialist visit costs $90. A referral from the primary care doctor is needed to see a specialist."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "How much does a prenatal visit cost?": {
+   "answer": "Prenatal visits are covered in full under the Riverside Bronze Plan.",
+   "claims": [
+    {
+     "text": "Prenatal visits are covered in full under the Riverside Bronze Plan.",
+     "quote": "Prenatal visits are covered in full.",
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Maternity",
+     "page": 2
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 30% of the hospital cost after the deductible."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $45. A specialist visit costs $90. A referral from the primary care doctor is needed to see a specialist."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $15. Video visits are available every day of the week."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $95. A ground ambulance trip costs $350."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $500. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $45. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $20 for a 30-day supply. Brand-name drugs cost $80 for a 30-day supply. For specialty drugs, the member pays 50% of the cost and needs prior authorization."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $3,000 per person and $6,000 per family. Preventive care is covered before the deductible is met."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "How much does a primary care visit cost?": {
+   "answer": "A primary care visit costs $45 under the Riverside Bronze Plan.",
+   "claims": [
+    {
+     "text": "A primary care visit costs $45 under the Riverside Bronze Plan.",
+     "quote": "A primary care visit costs $45.",
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $45. A specialist visit costs $90. A referral from the primary care doctor is needed to see a specialist."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $95. A ground ambulance trip costs $350."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $500. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $15. Video visits are available every day of the week."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $8,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 30% of the hospital cost after the deductible."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $45. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $3,000 per person and $6,000 per family. Preventive care is covered before the deductible is met."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "How much does an emergency room visit cost?": {
+   "answer": "An emergency room visit costs $500 under the Riverside Bronze Plan. The fee is waived if the member is admitted to the hospital under the Riverside Bronze Plan.",
+   "claims": [
+    {
+     "text": "An emergency room visit costs $500 under the Riverside Bronze Plan.",
+     "quote": "An emergency room visit costs $500.",
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1
+    },
+    {
+     "text": "The fee is waived if the member is admitted to the hospital under the Riverside Bronze Plan.",
+     "quote": "The fee is waived if the member is admitted to the hospital.",
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $500. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $95. A ground ambulance trip costs $350."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $45. A specialist visit costs $90. A referral from the primary care doctor is needed to see a specialist."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $15. Video visits are available every day of the week."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $45. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 30% of the hospital cost after the deductible."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $8,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $20 for a 30-day supply. Brand-name drugs cost $80 for a 30-day supply. For specialty drugs, the member pays 50% of the cost and needs prior authorization."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "How much does a 30-day supply of generic drugs cost?": {
+   "answer": "Generic drugs cost $20 for a 30-day supply under the Riverside Bronze Plan.",
+   "claims": [
+    {
+     "text": "Generic drugs cost $20 for a 30-day supply under the Riverside Bronze Plan.",
+     "quote": "Generic drugs cost $20 for a 30-day supply.",
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $20 for a 30-day supply. Brand-name drugs cost $80 for a 30-day supply. For specialty drugs, the member pays 50% of the cost and needs prior authorization."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $45. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $45. A specialist visit costs $90. A referral from the primary care doctor is needed to see a specialist."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $15. Video visits are available every day of the week."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $95. A ground ambulance trip costs $350."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $8,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $3,000 per person and $6,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $500. The fee is waived if the member is admitted to the hospital."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "How much does an outpatient therapy session cost for mental health?": {
+   "answer": "For the Riverside Bronze Plan, an outpatient therapy session costs $45.",
+   "claims": [
+    {
+     "text": "For the Riverside Bronze Plan, an outpatient therapy session costs $45.",
+     "quote": "An outpatient therapy session costs $45.",
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $45. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $8,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $500. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $45. A specialist visit costs $90. A referral from the primary care doctor is needed to see a specialist."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $15. Video visits are available every day of the week."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $95. A ground ambulance trip costs $350."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Physical Therapy",
+     "page": 2,
+     "text": "The plan covers up to 20 physical therapy sessions a year. More sessions need prior authorization."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $3,000 per person and $6,000 per family. Preventive care is covered before the deductible is met."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "What is the out-of-pocket maximum a member pays a year for covered care?": {
+   "answer": "Under the Riverside Bronze Plan, a member pays at most $8,500 a year for covered care.",
+   "claims": [
+    {
+     "text": "Under the Riverside Bronze Plan, a member pays at most $8,500 a year for covered care.",
+     "quote": "A member pays at most $8,500 a year for covered care.",
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $8,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Out-of-Network Care",
+     "page": 2,
+     "text": "The plan pays 40% of the allowed amount for out-of-network care. Members pay the rest and any amount above it."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 30% of the hospital cost after the deductible."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $3,000 per person and $6,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $20 for a 30-day supply. Brand-name drugs cost $80 for a 30-day supply. For specialty drugs, the member pays 50% of the cost and needs prior authorization."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $500. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $45. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Vision",
+     "page": 2,
+     "text": "One eye exam a year is covered in full. Adult glasses are not covered."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "How many eye exams a year are covered in full for vision?": {
+   "answer": "One eye exam a year is covered in full for vision under the Riverside Bronze Plan.",
+   "claims": [
+    {
+     "text": "One eye exam a year is covered in full for vision under the Riverside Bronze Plan.",
+     "quote": "One eye exam a year is covered in full.",
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Vision",
+     "page": 2
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Vision",
+     "page": 2,
+     "text": "One eye exam a year is covered in full. Adult glasses are not covered."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $15. Video visits are available every day of the week."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $45. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $45. A specialist visit costs $90. A referral from the primary care doctor is needed to see a specialist."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $95. A ground ambulance trip costs $350."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $20 for a 30-day supply. Brand-name drugs cost $80 for a 30-day supply. For specialty drugs, the member pays 50% of the cost and needs prior authorization."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $3,000 per person and $6,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $500. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $8,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Exclusions",
+     "page": 2,
+     "text": "The plan does not cover cosmetic surgery, experimental treatments or travel expenses."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Out-of-Network Care",
+     "page": 2,
+     "text": "The plan pays 40% of the allowed amount for out-of-network care. Members pay the rest and any amount above it."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Physical Therapy",
+     "page": 2,
+     "text": "The plan covers up to 20 physical therapy sessions a year. More sessions need prior authorization."
+    },
+    {
+     "source": "bronze.pdf",
+     "plan": "Riverside Bronze Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 30% of the hospital cost after the deductible."
+    }
+   ],
+   "usage": {},
+   "rewritten": "What is the frequency limitation and cost-sharing for routine vision eye exams?",
+   "seconds": 0
+  }
+ },
+ "gold.pdf": {
+  "What is the yearly deductible per person and per family?": {
+   "answer": "Under the Riverside Gold Plan, the yearly deductible is $500 per person. Under the Riverside Gold Plan, the yearly deductible is $1,000 per family.",
+   "claims": [
+    {
+     "text": "Under the Riverside Gold Plan, the yearly deductible is $500 per person.",
+     "quote": "The yearly deductible is $500 per person and $1,000 per family.",
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Deductible",
+     "page": 1
+    },
+    {
+     "text": "Under the Riverside Gold Plan, the yearly deductible is $1,000 per family.",
+     "quote": "The yearly deductible is $500 per person and $1,000 per family.",
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Deductible",
+     "page": 1
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $500 per person and $1,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Vision",
+     "page": 2,
+     "text": "One eye exam a year is covered in full. The plan pays up to $250 a year for adult glasses."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 10% of the hospital cost after the deductible."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $3,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $15. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Physical Therapy",
+     "page": 2,
+     "text": "The plan covers up to 45 physical therapy sessions a year. More sessions need prior authorization."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $15. A specialist visit costs $35. No referral is needed to see a specialist."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $5 for a 30-day supply. Brand-name drugs cost $25 for a 30-day supply. For specialty drugs, the member pays 20% of the cost and needs prior authorization."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "How many eye exams are covered in full each year?": {
+   "answer": "In the Riverside Gold Plan, one eye exam a year is covered in full.",
+   "claims": [
+    {
+     "text": "In the Riverside Gold Plan, one eye exam a year is covered in full.",
+     "quote": "One eye exam a year is covered in full.",
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Vision",
+     "page": 2
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Vision",
+     "page": 2,
+     "text": "One eye exam a year is covered in full. The plan pays up to $250 a year for adult glasses."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Physical Therapy",
+     "page": 2,
+     "text": "The plan covers up to 45 physical therapy sessions a year. More sessions need prior authorization."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 10% of the hospital cost after the deductible."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $3,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $500 per person and $1,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Exclusions",
+     "page": 2,
+     "text": "The plan does not cover cosmetic surgery, experimental treatments or travel expenses."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $5 for a 30-day supply. Brand-name drugs cost $25 for a 30-day supply. For specialty drugs, the member pays 20% of the cost and needs prior authorization."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $15. There is no yearly limit on the number of sessions."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "Do I need a referral to see a specialist?": {
+   "answer": "Under the Riverside Gold Plan, no referral is needed to see a specialist.",
+   "claims": [
+    {
+     "text": "Under the Riverside Gold Plan, no referral is needed to see a specialist.",
+     "quote": "No referral is needed to see a specialist.",
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $15. A specialist visit costs $35. No referral is needed to see a specialist."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $5 for a 30-day supply. Brand-name drugs cost $25 for a 30-day supply. For specialty drugs, the member pays 20% of the cost and needs prior authorization."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Physical Therapy",
+     "page": 2,
+     "text": "The plan covers up to 45 physical therapy sessions a year. More sessions need prior authorization."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $0. Video visits are available every day of the week."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $3,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $500 per person and $1,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Vision",
+     "page": 2,
+     "text": "One eye exam a year is covered in full. The plan pays up to $250 a year for adult glasses."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $35. A ground ambulance trip costs $100."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "Is the emergency room fee waived if I am admitted to the hospital?": {
+   "answer": "In the Riverside Gold Plan, the emergency room fee is waived if the member is admitted to the hospital.",
+   "claims": [
+    {
+     "text": "In the Riverside Gold Plan, the emergency room fee is waived if the member is admitted to the hospital.",
+     "quote": "The fee is waived if the member is admitted to the hospital.",
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $150. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 10% of the hospital cost after the deductible."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $35. A ground ambulance trip costs $100."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $15. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $0. Video visits are available every day of the week."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $15. A specialist visit costs $35. No referral is needed to see a specialist."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Out-of-Network Care",
+     "page": 2,
+     "text": "The plan pays 70% of the allowed amount for out-of-network care. Members pay the rest and any amount above it."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $500 per person and $1,000 per family. Preventive care is covered before the deductible is met."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "What is the cost for a 30-day supply of generic prescription drugs?": {
+   "answer": "Generic drugs cost $5 for a 30-day supply under the Riverside Gold Plan.",
+   "claims": [
+    {
+     "text": "Generic drugs cost $5 for a 30-day supply under the Riverside Gold Plan.",
+     "quote": "Generic drugs cost $5 for a 30-day supply.",
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $5 for a 30-day supply. Brand-name drugs cost $25 for a 30-day supply. For specialty drugs, the member pays 20% of the cost and needs prior authorization."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $15. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $15. A specialist visit costs $35. No referral is needed to see a specialist."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $0. Video visits are available every day of the week."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $35. A ground ambulance trip costs $100."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $3,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $150. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $500 per person and $1,000 per family. Preventive care is covered before the deductible is met."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "What is the most a member pays out-of-pocket in a year for covered care?": {
+   "answer": "Under the Riverside Gold Plan, a member pays at most $3,500 a year for covered care.",
+   "claims": [
+    {
+     "text": "Under the Riverside Gold Plan, a member pays at most $3,500 a year for covered care.",
+     "quote": "A member pays at most $3,500 a year for covered care.",
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $3,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Out-of-Network Care",
+     "page": 2,
+     "text": "The plan pays 70% of the allowed amount for out-of-network care. Members pay the rest and any amount above it."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 10% of the hospital cost after the deductible."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Vision",
+     "page": 2,
+     "text": "One eye exam a year is covered in full. The plan pays up to $250 a year for adult glasses."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $500 per person and $1,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $5 for a 30-day supply. Brand-name drugs cost $25 for a 30-day supply. For specialty drugs, the member pays 20% of the cost and needs prior authorization."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $150. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $15. There is no yearly limit on the number of sessions."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "What percentage of the allowed amount does the plan pay for out-of-network care?": {
+   "answer": "The Riverside Gold Plan pays 70% of the allowed amount for out-of-network care.",
+   "claims": [
+    {
+     "text": "The Riverside Gold Plan pays 70% of the allowed amount for out-of-network care.",
+     "quote": "The plan pays 70% of the allowed amount for out-of-network care.",
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Out-of-Network Care",
+     "page": 2
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Out-of-Network Care",
+     "page": 2,
+     "text": "The plan pays 70% of the allowed amount for out-of-network care. Members pay the rest and any amount above it."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $3,500 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 10% of the hospital cost after the deductible."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $5 for a 30-day supply. Brand-name drugs cost $25 for a 30-day supply. For specialty drugs, the member pays 20% of the cost and needs prior authorization."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $500 per person and $1,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $15. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Vision",
+     "page": 2,
+     "text": "One eye exam a year is covered in full. The plan pays up to $250 a year for adult glasses."
+    },
+    {
+     "source": "gold.pdf",
+     "plan": "Riverside Gold Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $150. The fee is waived if the member is admitted to the hospital."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  }
+ },
+ "silver.pdf": {
+  "How much is the yearly deductible for an individual?": {
+   "answer": "For an individual, the yearly deductible for the Riverside Silver Plan is $1,500.",
+   "claims": [
+    {
+     "text": "For an individual, the yearly deductible for the Riverside Silver Plan is $1,500.",
+     "quote": "The yearly deductible is $1,500 per person and $3,000 per family.",
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Deductible",
+     "page": 1
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $1,500 per person and $3,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Vision",
+     "page": 2,
+     "text": "One eye exam a year is covered in full. The plan pays up to $100 a year for adult glasses."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $6,000 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 20% of the hospital cost after the deductible."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $30. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $10 for a 30-day supply. Brand-name drugs cost $45 for a 30-day supply. For specialty drugs, the member pays 30% of the cost and needs prior authorization."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $30. A specialist visit costs $60. No referral is needed to see a specialist."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $300. The fee is waived if the member is admitted to the hospital."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "How much does an adult eye exam cost?": {
+   "answer": "Under the Riverside Silver Plan, one eye exam a year is covered in full.",
+   "claims": [
+    {
+     "text": "Under the Riverside Silver Plan, one eye exam a year is covered in full.",
+     "quote": "One eye exam a year is covered in full.",
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Vision",
+     "page": 2
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Vision",
+     "page": 2,
+     "text": "One eye exam a year is covered in full. The plan pays up to $100 a year for adult glasses."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $5. Video visits are available every day of the week."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $30. A specialist visit costs $60. No referral is needed to see a specialist."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $30. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $1,500 per person and $3,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $300. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $60. A ground ambulance trip costs $200."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $10 for a 30-day supply. Brand-name drugs cost $45 for a 30-day supply. For specialty drugs, the member pays 30% of the cost and needs prior authorization."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "How much does a primary care visit cost?": {
+   "answer": "A primary care visit costs $30 under the Riverside Silver Plan.",
+   "claims": [
+    {
+     "text": "A primary care visit costs $30 under the Riverside Silver Plan.",
+     "quote": "A primary care visit costs $30.",
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $30. A specialist visit costs $60. No referral is needed to see a specialist."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $60. A ground ambulance trip costs $200."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $300. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $5. Video visits are available every day of the week."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $6,000 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 20% of the hospital cost after the deductible."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $30. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $1,500 per person and $3,000 per family. Preventive care is covered before the deductible is met."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "How much does an emergency room visit cost?": {
+   "answer": "An emergency room visit costs $300 under the Riverside Silver Plan. The emergency room fee is waived if the member is admitted to the hospital under the Riverside Silver Plan.",
+   "claims": [
+    {
+     "text": "An emergency room visit costs $300 under the Riverside Silver Plan.",
+     "quote": "An emergency room visit costs $300.",
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1
+    },
+    {
+     "text": "The emergency room fee is waived if the member is admitted to the hospital under the Riverside Silver Plan.",
+     "quote": "The fee is waived if the member is admitted to the hospital.",
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $300. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $60. A ground ambulance trip costs $200."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $30. A specialist visit costs $60. No referral is needed to see a specialist."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $5. Video visits are available every day of the week."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $30. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 20% of the hospital cost after the deductible."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $10 for a 30-day supply. Brand-name drugs cost $45 for a 30-day supply. For specialty drugs, the member pays 30% of the cost and needs prior authorization."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $1,500 per person and $3,000 per family. Preventive care is covered before the deductible is met."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "How much does a 30-day supply of generic drugs cost?": {
+   "answer": "Under the Riverside Silver Plan, generic drugs cost $10 for a 30-day supply.",
+   "claims": [
+    {
+     "text": "Under the Riverside Silver Plan, generic drugs cost $10 for a 30-day supply.",
+     "quote": "Generic drugs cost $10 for a 30-day supply.",
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $10 for a 30-day supply. Brand-name drugs cost $45 for a 30-day supply. For specialty drugs, the member pays 30% of the cost and needs prior authorization."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Mental Health",
+     "page": 2,
+     "text": "An outpatient therapy session costs $30. There is no yearly limit on the number of sessions."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $30. A specialist visit costs $60. No referral is needed to see a specialist."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $5. Video visits are available every day of the week."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $60. A ground ambulance trip costs $200."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $1,500 per person and $3,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $6,000 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $300. The fee is waived if the member is admitted to the hospital."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "Does the plan cover cosmetic surgery?": {
+   "answer": "The Riverside Silver Plan does not cover cosmetic surgery.",
+   "claims": [
+    {
+     "text": "The Riverside Silver Plan does not cover cosmetic surgery.",
+     "quote": "The plan does not cover cosmetic surgery, experimental treatments or travel expenses.",
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Exclusions",
+     "page": 2
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Exclusions",
+     "page": 2,
+     "text": "The plan does not cover cosmetic surgery, experimental treatments or travel expenses."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Physical Therapy",
+     "page": 2,
+     "text": "The plan covers up to 30 physical therapy sessions a year. More sessions need prior authorization."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Vision",
+     "page": 2,
+     "text": "One eye exam a year is covered in full. The plan pays up to $100 a year for adult glasses."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $6,000 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 20% of the hospital cost after the deductible."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Deductible",
+     "page": 1,
+     "text": "The yearly deductible is $1,500 per person and $3,000 per family. Preventive care is covered before the deductible is met."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "About This Document",
+     "page": 1,
+     "text": "This sample describes an invented plan. It is not a real insurance product."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Out-of-Network Care",
+     "page": 2,
+     "text": "The plan pays 50% of the allowed amount for out-of-network care. Members pay the rest and any amount above it."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  },
+  "How much does a member pay for prenatal visits?": {
+   "answer": "In the Riverside Silver Plan, prenatal visits are covered in full.",
+   "claims": [
+    {
+     "text": "In the Riverside Silver Plan, prenatal visits are covered in full.",
+     "quote": "Prenatal visits are covered in full.",
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Maternity",
+     "page": 2
+    }
+   ],
+   "warning": "",
+   "needs_detail": false,
+   "removed": [],
+   "sources": [
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Maternity",
+     "page": 2,
+     "text": "Prenatal visits are covered in full. For the delivery, the member pays 20% of the hospital cost after the deductible."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Emergency Care",
+     "page": 1,
+     "text": "An emergency room visit costs $300. The fee is waived if the member is admitted to the hospital."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Out-of-Pocket Maximum",
+     "page": 1,
+     "text": "A member pays at most $6,000 a year for covered care. After that, the plan pays 100% of covered costs until the end of the year."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Primary Care and Specialists",
+     "page": 1,
+     "text": "A primary care visit costs $30. A specialist visit costs $60. No referral is needed to see a specialist."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Prescription Drugs",
+     "page": 2,
+     "text": "Generic drugs cost $10 for a 30-day supply. Brand-name drugs cost $45 for a 30-day supply. For specialty drugs, the member pays 30% of the cost and needs prior authorization."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Telehealth",
+     "page": 1,
+     "text": "A video visit with a doctor costs $5. Video visits are available every day of the week."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Urgent Care and Ambulance",
+     "page": 1,
+     "text": "An urgent care visit costs $60. A ground ambulance trip costs $200."
+    },
+    {
+     "source": "silver.pdf",
+     "plan": "Riverside Silver Plan (fictional)",
+     "section": "Out-of-Network Care",
+     "page": 2,
+     "text": "The plan pays 50% of the allowed amount for out-of-network care. Members pay the rest and any amount above it."
+    }
+   ],
+   "usage": {},
+   "rewritten": "",
+   "seconds": 0
+  }
+ }
+}

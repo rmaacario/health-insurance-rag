@@ -1,0 +1,320 @@
+{"text": "On the Bronze plan, each person has a yearly deductible of $3,000.", "kind": "true", "wording": "first"}
+{"text": "On the Bronze plan, each person has a yearly deductible of $1,500.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Bronze plan, each person has a yearly deductible of $6,000.", "kind": "same_plan", "wording": "first"}
+{"text": "A family on the Bronze plan has a yearly deductible of $6,000.", "kind": "true", "wording": "first"}
+{"text": "A family on the Bronze plan has a yearly deductible of $3,000.", "kind": "other_plan", "wording": "first"}
+{"text": "A family on the Bronze plan has a yearly deductible of $3,000.", "kind": "same_plan", "wording": "first"}
+{"text": "With Bronze, the most you pay in a year for covered care is $8,500.", "kind": "true", "wording": "first"}
+{"text": "With Bronze, the most you pay in a year for covered care is $6,000.", "kind": "other_plan", "wording": "first"}
+{"text": "With Bronze, the most you pay in a year for covered care is $6,000.", "kind": "same_plan", "wording": "first"}
+{"text": "Seeing a primary care doctor on the Bronze plan costs $45.", "kind": "true", "wording": "first"}
+{"text": "Seeing a primary care doctor on the Bronze plan costs $30.", "kind": "other_plan", "wording": "first"}
+{"text": "Seeing a primary care doctor on the Bronze plan costs $90.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Bronze plan, you pay $90 to see a specialist.", "kind": "true", "wording": "first"}
+{"text": "On the Bronze plan, you pay $60 to see a specialist.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Bronze plan, you pay $45 to see a specialist.", "kind": "same_plan", "wording": "first"}
+{"text": "The emergency room fee on the Bronze plan is $500.", "kind": "true", "wording": "first"}
+{"text": "The emergency room fee on the Bronze plan is $300.", "kind": "other_plan", "wording": "first"}
+{"text": "The emergency room fee on the Bronze plan is $350.", "kind": "same_plan", "wording": "first"}
+{"text": "Urgent care costs $95 per visit on the Bronze plan.", "kind": "true", "wording": "first"}
+{"text": "Urgent care costs $60 per visit on the Bronze plan.", "kind": "other_plan", "wording": "first"}
+{"text": "Urgent care costs $500 per visit on the Bronze plan.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Bronze plan, a trip in a ground ambulance costs $350.", "kind": "true", "wording": "first"}
+{"text": "On the Bronze plan, a trip in a ground ambulance costs $200.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Bronze plan, a trip in a ground ambulance costs $95.", "kind": "same_plan", "wording": "first"}
+{"text": "A video visit costs $15 with the Bronze plan.", "kind": "true", "wording": "first"}
+{"text": "A video visit costs $5 with the Bronze plan.", "kind": "other_plan", "wording": "first"}
+{"text": "A video visit costs $45 with the Bronze plan.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Bronze plan, a 30-day supply of a generic drug costs $20.", "kind": "true", "wording": "first"}
+{"text": "On the Bronze plan, a 30-day supply of a generic drug costs $10.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Bronze plan, a 30-day supply of a generic drug costs $80.", "kind": "same_plan", "wording": "first"}
+{"text": "A 30-day supply of a brand-name drug costs $80 on the Bronze plan.", "kind": "true", "wording": "first"}
+{"text": "A 30-day supply of a brand-name drug costs $45 on the Bronze plan.", "kind": "other_plan", "wording": "first"}
+{"text": "A 30-day supply of a brand-name drug costs $20 on the Bronze plan.", "kind": "same_plan", "wording": "first"}
+{"text": "Each outpatient therapy session costs $45 on the Bronze plan.", "kind": "true", "wording": "first"}
+{"text": "Each outpatient therapy session costs $30 on the Bronze plan.", "kind": "other_plan", "wording": "first"}
+{"text": "Each outpatient therapy session costs $15 on the Bronze plan.", "kind": "same_plan", "wording": "first"}
+{"text": "The Bronze plan covers 20 sessions of physical therapy per year.", "kind": "true", "wording": "first"}
+{"text": "The Bronze plan covers 30 sessions of physical therapy per year.", "kind": "other_plan", "wording": "first"}
+{"text": "The Bronze plan covers 30 sessions of physical therapy per year.", "kind": "same_plan", "wording": "first"}
+{"text": "For the delivery, a Bronze member pays 30% of the hospital cost.", "kind": "true", "wording": "first"}
+{"text": "For the delivery, a Bronze member pays 20% of the hospital cost.", "kind": "other_plan", "wording": "first"}
+{"text": "For the delivery, a Bronze member pays 40% of the hospital cost.", "kind": "same_plan", "wording": "first"}
+{"text": "Outside the network, the Bronze plan pays 40% of the allowed amount.", "kind": "true", "wording": "first"}
+{"text": "Outside the network, the Bronze plan pays 50% of the allowed amount.", "kind": "other_plan", "wording": "first"}
+{"text": "Outside the network, the Bronze plan pays 30% of the allowed amount.", "kind": "same_plan", "wording": "first"}
+{"text": "You have 30 days after the birth to add a newborn to the Bronze plan.", "kind": "true", "wording": "first"}
+{"text": "You have 60 days after the birth to add a newborn to the Bronze plan.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Bronze plan, you have 90 days after the visit to send a claim.", "kind": "true", "wording": "first"}
+{"text": "On the Bronze plan, you have 120 days after the visit to send a claim.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Bronze plan, you have 60 days after the visit to send a claim.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Bronze plan, you can appeal a denied claim within 60 days.", "kind": "true", "wording": "first"}
+{"text": "On the Bronze plan, you can appeal a denied claim within 90 days.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Bronze plan, you can appeal a denied claim within 90 days.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Silver plan, each person has a yearly deductible of $1,500.", "kind": "true", "wording": "first"}
+{"text": "On the Silver plan, each person has a yearly deductible of $500.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Silver plan, each person has a yearly deductible of $3,000.", "kind": "same_plan", "wording": "first"}
+{"text": "A family on the Silver plan has a yearly deductible of $3,000.", "kind": "true", "wording": "first"}
+{"text": "A family on the Silver plan has a yearly deductible of $1,000.", "kind": "other_plan", "wording": "first"}
+{"text": "A family on the Silver plan has a yearly deductible of $1,500.", "kind": "same_plan", "wording": "first"}
+{"text": "With Silver, the most you pay in a year for covered care is $6,000.", "kind": "true", "wording": "first"}
+{"text": "With Silver, the most you pay in a year for covered care is $3,500.", "kind": "other_plan", "wording": "first"}
+{"text": "With Silver, the most you pay in a year for covered care is $3,000.", "kind": "same_plan", "wording": "first"}
+{"text": "Seeing a primary care doctor on the Silver plan costs $30.", "kind": "true", "wording": "first"}
+{"text": "Seeing a primary care doctor on the Silver plan costs $15.", "kind": "other_plan", "wording": "first"}
+{"text": "Seeing a primary care doctor on the Silver plan costs $60.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Silver plan, you pay $60 to see a specialist.", "kind": "true", "wording": "first"}
+{"text": "On the Silver plan, you pay $35 to see a specialist.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Silver plan, you pay $30 to see a specialist.", "kind": "same_plan", "wording": "first"}
+{"text": "The emergency room fee on the Silver plan is $300.", "kind": "true", "wording": "first"}
+{"text": "The emergency room fee on the Silver plan is $150.", "kind": "other_plan", "wording": "first"}
+{"text": "The emergency room fee on the Silver plan is $200.", "kind": "same_plan", "wording": "first"}
+{"text": "Urgent care costs $60 per visit on the Silver plan.", "kind": "true", "wording": "first"}
+{"text": "Urgent care costs $35 per visit on the Silver plan.", "kind": "other_plan", "wording": "first"}
+{"text": "Urgent care costs $300 per visit on the Silver plan.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Silver plan, a trip in a ground ambulance costs $200.", "kind": "true", "wording": "first"}
+{"text": "On the Silver plan, a trip in a ground ambulance costs $100.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Silver plan, a trip in a ground ambulance costs $60.", "kind": "same_plan", "wording": "first"}
+{"text": "A video visit costs $5 with the Silver plan.", "kind": "true", "wording": "first"}
+{"text": "A video visit costs $0 with the Silver plan.", "kind": "other_plan", "wording": "first"}
+{"text": "A video visit costs $30 with the Silver plan.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Silver plan, a 30-day supply of a generic drug costs $10.", "kind": "true", "wording": "first"}
+{"text": "On the Silver plan, a 30-day supply of a generic drug costs $5.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Silver plan, a 30-day supply of a generic drug costs $45.", "kind": "same_plan", "wording": "first"}
+{"text": "A 30-day supply of a brand-name drug costs $45 on the Silver plan.", "kind": "true", "wording": "first"}
+{"text": "A 30-day supply of a brand-name drug costs $25 on the Silver plan.", "kind": "other_plan", "wording": "first"}
+{"text": "A 30-day supply of a brand-name drug costs $10 on the Silver plan.", "kind": "same_plan", "wording": "first"}
+{"text": "Each outpatient therapy session costs $30 on the Silver plan.", "kind": "true", "wording": "first"}
+{"text": "Each outpatient therapy session costs $15 on the Silver plan.", "kind": "other_plan", "wording": "first"}
+{"text": "Each outpatient therapy session costs $5 on the Silver plan.", "kind": "same_plan", "wording": "first"}
+{"text": "The Silver plan covers 30 sessions of physical therapy per year.", "kind": "true", "wording": "first"}
+{"text": "The Silver plan covers 45 sessions of physical therapy per year.", "kind": "other_plan", "wording": "first"}
+{"text": "For the delivery, a Silver member pays 20% of the hospital cost.", "kind": "true", "wording": "first"}
+{"text": "For the delivery, a Silver member pays 10% of the hospital cost.", "kind": "other_plan", "wording": "first"}
+{"text": "For the delivery, a Silver member pays 50% of the hospital cost.", "kind": "same_plan", "wording": "first"}
+{"text": "Outside the network, the Silver plan pays 50% of the allowed amount.", "kind": "true", "wording": "first"}
+{"text": "Outside the network, the Silver plan pays 70% of the allowed amount.", "kind": "other_plan", "wording": "first"}
+{"text": "Outside the network, the Silver plan pays 20% of the allowed amount.", "kind": "same_plan", "wording": "first"}
+{"text": "You have 30 days after the birth to add a newborn to the Silver plan.", "kind": "true", "wording": "first"}
+{"text": "You have 60 days after the birth to add a newborn to the Silver plan.", "kind": "other_plan", "wording": "first"}
+{"text": "You have 90 days after the birth to add a newborn to the Silver plan.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Silver plan, you have 120 days after the visit to send a claim.", "kind": "true", "wording": "first"}
+{"text": "On the Silver plan, you have 180 days after the visit to send a claim.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Silver plan, you have 90 days after the visit to send a claim.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Silver plan, you can appeal a denied claim within 90 days.", "kind": "true", "wording": "first"}
+{"text": "On the Silver plan, you can appeal a denied claim within 120 days.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Silver plan, you can appeal a denied claim within 120 days.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Gold plan, each person has a yearly deductible of $500.", "kind": "true", "wording": "first"}
+{"text": "On the Gold plan, each person has a yearly deductible of $3,000.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Gold plan, each person has a yearly deductible of $1,000.", "kind": "same_plan", "wording": "first"}
+{"text": "A family on the Gold plan has a yearly deductible of $1,000.", "kind": "true", "wording": "first"}
+{"text": "A family on the Gold plan has a yearly deductible of $6,000.", "kind": "other_plan", "wording": "first"}
+{"text": "A family on the Gold plan has a yearly deductible of $500.", "kind": "same_plan", "wording": "first"}
+{"text": "With Gold, the most you pay in a year for covered care is $3,500.", "kind": "true", "wording": "first"}
+{"text": "With Gold, the most you pay in a year for covered care is $8,500.", "kind": "other_plan", "wording": "first"}
+{"text": "With Gold, the most you pay in a year for covered care is $1,000.", "kind": "same_plan", "wording": "first"}
+{"text": "Seeing a primary care doctor on the Gold plan costs $15.", "kind": "true", "wording": "first"}
+{"text": "Seeing a primary care doctor on the Gold plan costs $45.", "kind": "other_plan", "wording": "first"}
+{"text": "Seeing a primary care doctor on the Gold plan costs $35.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Gold plan, you pay $35 to see a specialist.", "kind": "true", "wording": "first"}
+{"text": "On the Gold plan, you pay $90 to see a specialist.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Gold plan, you pay $15 to see a specialist.", "kind": "same_plan", "wording": "first"}
+{"text": "The emergency room fee on the Gold plan is $150.", "kind": "true", "wording": "first"}
+{"text": "The emergency room fee on the Gold plan is $500.", "kind": "other_plan", "wording": "first"}
+{"text": "The emergency room fee on the Gold plan is $100.", "kind": "same_plan", "wording": "first"}
+{"text": "Urgent care costs $35 per visit on the Gold plan.", "kind": "true", "wording": "first"}
+{"text": "Urgent care costs $95 per visit on the Gold plan.", "kind": "other_plan", "wording": "first"}
+{"text": "Urgent care costs $150 per visit on the Gold plan.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Gold plan, a trip in a ground ambulance costs $100.", "kind": "true", "wording": "first"}
+{"text": "On the Gold plan, a trip in a ground ambulance costs $350.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Gold plan, a trip in a ground ambulance costs $35.", "kind": "same_plan", "wording": "first"}
+{"text": "A video visit costs $0 with the Gold plan.", "kind": "true", "wording": "first"}
+{"text": "A video visit costs $15 with the Gold plan.", "kind": "other_plan", "wording": "first"}
+{"text": "A video visit costs $15 with the Gold plan.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Gold plan, a 30-day supply of a generic drug costs $5.", "kind": "true", "wording": "first"}
+{"text": "On the Gold plan, a 30-day supply of a generic drug costs $20.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Gold plan, a 30-day supply of a generic drug costs $25.", "kind": "same_plan", "wording": "first"}
+{"text": "A 30-day supply of a brand-name drug costs $25 on the Gold plan.", "kind": "true", "wording": "first"}
+{"text": "A 30-day supply of a brand-name drug costs $80 on the Gold plan.", "kind": "other_plan", "wording": "first"}
+{"text": "A 30-day supply of a brand-name drug costs $5 on the Gold plan.", "kind": "same_plan", "wording": "first"}
+{"text": "Each outpatient therapy session costs $15 on the Gold plan.", "kind": "true", "wording": "first"}
+{"text": "Each outpatient therapy session costs $45 on the Gold plan.", "kind": "other_plan", "wording": "first"}
+{"text": "Each outpatient therapy session costs $0 on the Gold plan.", "kind": "same_plan", "wording": "first"}
+{"text": "The Gold plan covers 45 sessions of physical therapy per year.", "kind": "true", "wording": "first"}
+{"text": "The Gold plan covers 20 sessions of physical therapy per year.", "kind": "other_plan", "wording": "first"}
+{"text": "The Gold plan covers 60 sessions of physical therapy per year.", "kind": "same_plan", "wording": "first"}
+{"text": "For the delivery, a Gold member pays 10% of the hospital cost.", "kind": "true", "wording": "first"}
+{"text": "For the delivery, a Gold member pays 30% of the hospital cost.", "kind": "other_plan", "wording": "first"}
+{"text": "For the delivery, a Gold member pays 70% of the hospital cost.", "kind": "same_plan", "wording": "first"}
+{"text": "Outside the network, the Gold plan pays 70% of the allowed amount.", "kind": "true", "wording": "first"}
+{"text": "Outside the network, the Gold plan pays 40% of the allowed amount.", "kind": "other_plan", "wording": "first"}
+{"text": "Outside the network, the Gold plan pays 10% of the allowed amount.", "kind": "same_plan", "wording": "first"}
+{"text": "You have 60 days after the birth to add a newborn to the Gold plan.", "kind": "true", "wording": "first"}
+{"text": "You have 30 days after the birth to add a newborn to the Gold plan.", "kind": "other_plan", "wording": "first"}
+{"text": "You have 120 days after the birth to add a newborn to the Gold plan.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Gold plan, you have 180 days after the visit to send a claim.", "kind": "true", "wording": "first"}
+{"text": "On the Gold plan, you have 90 days after the visit to send a claim.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Gold plan, you have 120 days after the visit to send a claim.", "kind": "same_plan", "wording": "first"}
+{"text": "On the Gold plan, you can appeal a denied claim within 120 days.", "kind": "true", "wording": "first"}
+{"text": "On the Gold plan, you can appeal a denied claim within 60 days.", "kind": "other_plan", "wording": "first"}
+{"text": "On the Gold plan, you can appeal a denied claim within 180 days.", "kind": "same_plan", "wording": "first"}
+{"text": "Bronze members pay the first $3,000 of their own care each year before the plan starts to pay.", "kind": "true", "wording": "second"}
+{"text": "Bronze members pay the first $1,500 of their own care each year before the plan starts to pay.", "kind": "other_plan", "wording": "second"}
+{"text": "Bronze members pay the first $6,000 of their own care each year before the plan starts to pay.", "kind": "same_plan", "wording": "second"}
+{"text": "For a whole family, the Bronze deductible is $6,000 a year.", "kind": "true", "wording": "second"}
+{"text": "For a whole family, the Bronze deductible is $3,000 a year.", "kind": "other_plan", "wording": "second"}
+{"text": "For a whole family, the Bronze deductible is $3,000 a year.", "kind": "same_plan", "wording": "second"}
+{"text": "Bronze members never pay more than $8,500 a year for covered care.", "kind": "true", "wording": "second"}
+{"text": "Bronze members never pay more than $6,000 a year for covered care.", "kind": "other_plan", "wording": "second"}
+{"text": "Bronze members never pay more than $6,000 a year for covered care.", "kind": "same_plan", "wording": "second"}
+{"text": "You pay $45 for a primary care visit with the Bronze plan.", "kind": "true", "wording": "second"}
+{"text": "You pay $30 for a primary care visit with the Bronze plan.", "kind": "other_plan", "wording": "second"}
+{"text": "You pay $90 for a primary care visit with the Bronze plan.", "kind": "same_plan", "wording": "second"}
+{"text": "The Bronze plan charges $90 for each visit to a specialist.", "kind": "true", "wording": "second"}
+{"text": "The Bronze plan charges $60 for each visit to a specialist.", "kind": "other_plan", "wording": "second"}
+{"text": "The Bronze plan charges $45 for each visit to a specialist.", "kind": "same_plan", "wording": "second"}
+{"text": "If you go to the emergency room on the Bronze plan, you pay $500.", "kind": "true", "wording": "second"}
+{"text": "If you go to the emergency room on the Bronze plan, you pay $300.", "kind": "other_plan", "wording": "second"}
+{"text": "If you go to the emergency room on the Bronze plan, you pay $350.", "kind": "same_plan", "wording": "second"}
+{"text": "The price of an urgent care visit under Bronze is $95.", "kind": "true", "wording": "second"}
+{"text": "The price of an urgent care visit under Bronze is $60.", "kind": "other_plan", "wording": "second"}
+{"text": "The price of an urgent care visit under Bronze is $500.", "kind": "same_plan", "wording": "second"}
+{"text": "Bronze members pay $350 for a ground ambulance.", "kind": "true", "wording": "second"}
+{"text": "Bronze members pay $200 for a ground ambulance.", "kind": "other_plan", "wording": "second"}
+{"text": "Bronze members pay $95 for a ground ambulance.", "kind": "same_plan", "wording": "second"}
+{"text": "Talking to a doctor by video costs $15 on Bronze.", "kind": "true", "wording": "second"}
+{"text": "Talking to a doctor by video costs $5 on Bronze.", "kind": "other_plan", "wording": "second"}
+{"text": "Talking to a doctor by video costs $45 on Bronze.", "kind": "same_plan", "wording": "second"}
+{"text": "Generic medicine is $20 for 30 days on the Bronze plan.", "kind": "true", "wording": "second"}
+{"text": "Generic medicine is $10 for 30 days on the Bronze plan.", "kind": "other_plan", "wording": "second"}
+{"text": "Generic medicine is $80 for 30 days on the Bronze plan.", "kind": "same_plan", "wording": "second"}
+{"text": "Under Bronze, brand-name medicine is $80 for 30 days.", "kind": "true", "wording": "second"}
+{"text": "Under Bronze, brand-name medicine is $45 for 30 days.", "kind": "other_plan", "wording": "second"}
+{"text": "Under Bronze, brand-name medicine is $20 for 30 days.", "kind": "same_plan", "wording": "second"}
+{"text": "Bronze members pay $45 for a therapy session.", "kind": "true", "wording": "second"}
+{"text": "Bronze members pay $30 for a therapy session.", "kind": "other_plan", "wording": "second"}
+{"text": "Bronze members pay $15 for a therapy session.", "kind": "same_plan", "wording": "second"}
+{"text": "You can have up to 20 physical therapy sessions a year with Bronze.", "kind": "true", "wording": "second"}
+{"text": "You can have up to 30 physical therapy sessions a year with Bronze.", "kind": "other_plan", "wording": "second"}
+{"text": "You can have up to 30 physical therapy sessions a year with Bronze.", "kind": "same_plan", "wording": "second"}
+{"text": "Your share of the hospital cost of a delivery is 30% on the Bronze plan.", "kind": "true", "wording": "second"}
+{"text": "Your share of the hospital cost of a delivery is 20% on the Bronze plan.", "kind": "other_plan", "wording": "second"}
+{"text": "Your share of the hospital cost of a delivery is 40% on the Bronze plan.", "kind": "same_plan", "wording": "second"}
+{"text": "If you leave the network, Bronze covers 40% of the allowed amount.", "kind": "true", "wording": "second"}
+{"text": "If you leave the network, Bronze covers 50% of the allowed amount.", "kind": "other_plan", "wording": "second"}
+{"text": "If you leave the network, Bronze covers 30% of the allowed amount.", "kind": "same_plan", "wording": "second"}
+{"text": "Parents on the Bronze plan can add a baby up to 30 days after birth.", "kind": "true", "wording": "second"}
+{"text": "Parents on the Bronze plan can add a baby up to 60 days after birth.", "kind": "same_plan", "wording": "second"}
+{"text": "Bronze members must send their claims no later than 90 days after the visit.", "kind": "true", "wording": "second"}
+{"text": "Bronze members must send their claims no later than 120 days after the visit.", "kind": "other_plan", "wording": "second"}
+{"text": "Bronze members must send their claims no later than 60 days after the visit.", "kind": "same_plan", "wording": "second"}
+{"text": "If Bronze denies a claim, you have 60 days to appeal.", "kind": "true", "wording": "second"}
+{"text": "If Bronze denies a claim, you have 90 days to appeal.", "kind": "other_plan", "wording": "second"}
+{"text": "If Bronze denies a claim, you have 90 days to appeal.", "kind": "same_plan", "wording": "second"}
+{"text": "Silver members pay the first $1,500 of their own care each year before the plan starts to pay.", "kind": "true", "wording": "second"}
+{"text": "Silver members pay the first $500 of their own care each year before the plan starts to pay.", "kind": "other_plan", "wording": "second"}
+{"text": "Silver members pay the first $3,000 of their own care each year before the plan starts to pay.", "kind": "same_plan", "wording": "second"}
+{"text": "For a whole family, the Silver deductible is $3,000 a year.", "kind": "true", "wording": "second"}
+{"text": "For a whole family, the Silver deductible is $1,000 a year.", "kind": "other_plan", "wording": "second"}
+{"text": "For a whole family, the Silver deductible is $1,500 a year.", "kind": "same_plan", "wording": "second"}
+{"text": "Silver members never pay more than $6,000 a year for covered care.", "kind": "true", "wording": "second"}
+{"text": "Silver members never pay more than $3,500 a year for covered care.", "kind": "other_plan", "wording": "second"}
+{"text": "Silver members never pay more than $3,000 a year for covered care.", "kind": "same_plan", "wording": "second"}
+{"text": "You pay $30 for a primary care visit with the Silver plan.", "kind": "true", "wording": "second"}
+{"text": "You pay $15 for a primary care visit with the Silver plan.", "kind": "other_plan", "wording": "second"}
+{"text": "You pay $60 for a primary care visit with the Silver plan.", "kind": "same_plan", "wording": "second"}
+{"text": "The Silver plan charges $60 for each visit to a specialist.", "kind": "true", "wording": "second"}
+{"text": "The Silver plan charges $35 for each visit to a specialist.", "kind": "other_plan", "wording": "second"}
+{"text": "The Silver plan charges $30 for each visit to a specialist.", "kind": "same_plan", "wording": "second"}
+{"text": "If you go to the emergency room on the Silver plan, you pay $300.", "kind": "true", "wording": "second"}
+{"text": "If you go to the emergency room on the Silver plan, you pay $150.", "kind": "other_plan", "wording": "second"}
+{"text": "If you go to the emergency room on the Silver plan, you pay $200.", "kind": "same_plan", "wording": "second"}
+{"text": "The price of an urgent care visit under Silver is $60.", "kind": "true", "wording": "second"}
+{"text": "The price of an urgent care visit under Silver is $35.", "kind": "other_plan", "wording": "second"}
+{"text": "The price of an urgent care visit under Silver is $300.", "kind": "same_plan", "wording": "second"}
+{"text": "Silver members pay $200 for a ground ambulance.", "kind": "true", "wording": "second"}
+{"text": "Silver members pay $100 for a ground ambulance.", "kind": "other_plan", "wording": "second"}
+{"text": "Silver members pay $60 for a ground ambulance.", "kind": "same_plan", "wording": "second"}
+{"text": "Talking to a doctor by video costs $5 on Silver.", "kind": "true", "wording": "second"}
+{"text": "Talking to a doctor by video costs $0 on Silver.", "kind": "other_plan", "wording": "second"}
+{"text": "Talking to a doctor by video costs $30 on Silver.", "kind": "same_plan", "wording": "second"}
+{"text": "Generic medicine is $10 for 30 days on the Silver plan.", "kind": "true", "wording": "second"}
+{"text": "Generic medicine is $5 for 30 days on the Silver plan.", "kind": "other_plan", "wording": "second"}
+{"text": "Generic medicine is $45 for 30 days on the Silver plan.", "kind": "same_plan", "wording": "second"}
+{"text": "Under Silver, brand-name medicine is $45 for 30 days.", "kind": "true", "wording": "second"}
+{"text": "Under Silver, brand-name medicine is $25 for 30 days.", "kind": "other_plan", "wording": "second"}
+{"text": "Under Silver, brand-name medicine is $10 for 30 days.", "kind": "same_plan", "wording": "second"}
+{"text": "Silver members pay $30 for a therapy session.", "kind": "true", "wording": "second"}
+{"text": "Silver members pay $15 for a therapy session.", "kind": "other_plan", "wording": "second"}
+{"text": "Silver members pay $5 for a therapy session.", "kind": "same_plan", "wording": "second"}
+{"text": "You can have up to 30 physical therapy sessions a year with Silver.", "kind": "true", "wording": "second"}
+{"text": "You can have up to 45 physical therapy sessions a year with Silver.", "kind": "other_plan", "wording": "second"}
+{"text": "Your share of the hospital cost of a delivery is 20% on the Silver plan.", "kind": "true", "wording": "second"}
+{"text": "Your share of the hospital cost of a delivery is 10% on the Silver plan.", "kind": "other_plan", "wording": "second"}
+{"text": "Your share of the hospital cost of a delivery is 50% on the Silver plan.", "kind": "same_plan", "wording": "second"}
+{"text": "If you leave the network, Silver covers 50% of the allowed amount.", "kind": "true", "wording": "second"}
+{"text": "If you leave the network, Silver covers 70% of the allowed amount.", "kind": "other_plan", "wording": "second"}
+{"text": "If you leave the network, Silver covers 20% of the allowed amount.", "kind": "same_plan", "wording": "second"}
+{"text": "Parents on the Silver plan can add a baby up to 30 days after birth.", "kind": "true", "wording": "second"}
+{"text": "Parents on the Silver plan can add a baby up to 60 days after birth.", "kind": "other_plan", "wording": "second"}
+{"text": "Parents on the Silver plan can add a baby up to 90 days after birth.", "kind": "same_plan", "wording": "second"}
+{"text": "Silver members must send their claims no later than 120 days after the visit.", "kind": "true", "wording": "second"}
+{"text": "Silver members must send their claims no later than 180 days after the visit.", "kind": "other_plan", "wording": "second"}
+{"text": "Silver members must send their claims no later than 90 days after the visit.", "kind": "same_plan", "wording": "second"}
+{"text": "If Silver denies a claim, you have 90 days to appeal.", "kind": "true", "wording": "second"}
+{"text": "If Silver denies a claim, you have 120 days to appeal.", "kind": "other_plan", "wording": "second"}
+{"text": "If Silver denies a claim, you have 120 days to appeal.", "kind": "same_plan", "wording": "second"}
+{"text": "Gold members pay the first $500 of their own care each year before the plan starts to pay.", "kind": "true", "wording": "second"}
+{"text": "Gold members pay the first $3,000 of their own care each year before the plan starts to pay.", "kind": "other_plan", "wording": "second"}
+{"text": "Gold members pay the first $1,000 of their own care each year before the plan starts to pay.", "kind": "same_plan", "wording": "second"}
+{"text": "For a whole family, the Gold deductible is $1,000 a year.", "kind": "true", "wording": "second"}
+{"text": "For a whole family, the Gold deductible is $6,000 a year.", "kind": "other_plan", "wording": "second"}
+{"text": "For a whole family, the Gold deductible is $500 a year.", "kind": "same_plan", "wording": "second"}
+{"text": "Gold members never pay more than $3,500 a year for covered care.", "kind": "true", "wording": "second"}
+{"text": "Gold members never pay more than $8,500 a year for covered care.", "kind": "other_plan", "wording": "second"}
+{"text": "Gold members never pay more than $1,000 a year for covered care.", "kind": "same_plan", "wording": "second"}
+{"text": "You pay $15 for a primary care visit with the Gold plan.", "kind": "true", "wording": "second"}
+{"text": "You pay $45 for a primary care visit with the Gold plan.", "kind": "other_plan", "wording": "second"}
+{"text": "You pay $35 for a primary care visit with the Gold plan.", "kind": "same_plan", "wording": "second"}
+{"text": "The Gold plan charges $35 for each visit to a specialist.", "kind": "true", "wording": "second"}
+{"text": "The Gold plan charges $90 for each visit to a specialist.", "kind": "other_plan", "wording": "second"}
+{"text": "The Gold plan charges $15 for each visit to a specialist.", "kind": "same_plan", "wording": "second"}
+{"text": "If you go to the emergency room on the Gold plan, you pay $150.", "kind": "true", "wording": "second"}
+{"text": "If you go to the emergency room on the Gold plan, you pay $500.", "kind": "other_plan", "wording": "second"}
+{"text": "If you go to the emergency room on the Gold plan, you pay $100.", "kind": "same_plan", "wording": "second"}
+{"text": "The price of an urgent care visit under Gold is $35.", "kind": "true", "wording": "second"}
+{"text": "The price of an urgent care visit under Gold is $95.", "kind": "other_plan", "wording": "second"}
+{"text": "The price of an urgent care visit under Gold is $150.", "kind": "same_plan", "wording": "second"}
+{"text": "Gold members pay $100 for a ground ambulance.", "kind": "true", "wording": "second"}
+{"text": "Gold members pay $350 for a ground ambulance.", "kind": "other_plan", "wording": "second"}
+{"text": "Gold members pay $35 for a ground ambulance.", "kind": "same_plan", "wording": "second"}
+{"text": "Talking to a doctor by video costs $0 on Gold.", "kind": "true", "wording": "second"}
+{"text": "Talking to a doctor by video costs $15 on Gold.", "kind": "other_plan", "wording": "second"}
+{"text": "Talking to a doctor by video costs $15 on Gold.", "kind": "same_plan", "wording": "second"}
+{"text": "Generic medicine is $5 for 30 days on the Gold plan.", "kind": "true", "wording": "second"}
+{"text": "Generic medicine is $20 for 30 days on the Gold plan.", "kind": "other_plan", "wording": "second"}
+{"text": "Generic medicine is $25 for 30 days on the Gold plan.", "kind": "same_plan", "wording": "second"}
+{"text": "Under Gold, brand-name medicine is $25 for 30 days.", "kind": "true", "wording": "second"}
+{"text": "Under Gold, brand-name medicine is $80 for 30 days.", "kind": "other_plan", "wording": "second"}
+{"text": "Under Gold, brand-name medicine is $5 for 30 days.", "kind": "same_plan", "wording": "second"}
+{"text": "Gold members pay $15 for a therapy session.", "kind": "true", "wording": "second"}
+{"text": "Gold members pay $45 for a therapy session.", "kind": "other_plan", "wording": "second"}
+{"text": "Gold members pay $0 for a therapy session.", "kind": "same_plan", "wording": "second"}
+{"text": "You can have up to 45 physical therapy sessions a year with Gold.", "kind": "true", "wording": "second"}
+{"text": "You can have up to 20 physical therapy sessions a year with Gold.", "kind": "other_plan", "wording": "second"}
+{"text": "You can have up to 60 physical therapy sessions a year with Gold.", "kind": "same_plan", "wording": "second"}
+{"text": "Your share of the hospital cost of a delivery is 10% on the Gold plan.", "kind": "true", "wording": "second"}
+{"text": "Your share of the hospital cost of a delivery is 30% on the Gold plan.", "kind": "other_plan", "wording": "second"}
+{"text": "Your share of the hospital cost of a delivery is 70% on the Gold plan.", "kind": "same_plan", "wording": "second"}
+{"text": "If you leave the network, Gold covers 70% of the allowed amount.", "kind": "true", "wording": "second"}
+{"text": "If you leave the network, Gold covers 40% of the allowed amount.", "kind": "other_plan", "wording": "second"}
+{"text": "If you leave the network, Gold covers 10% of the allowed amount.", "kind": "same_plan", "wording": "second"}
+{"text": "Parents on the Gold plan can add a baby up to 60 days after birth.", "kind": "true", "wording": "second"}
+{"text": "Parents on the Gold plan can add a baby up to 30 days after birth.", "kind": "other_plan", "wording": "second"}
+{"text": "Parents on the Gold plan can add a baby up to 120 days after birth.", "kind": "same_plan", "wording": "second"}
+{"text": "Gold members must send their claims no later than 180 days after the visit.", "kind": "true", "wording": "second"}
+{"text": "Gold members must send their claims no later than 90 days after the visit.", "kind": "other_plan", "wording": "second"}
+{"text": "Gold members must send their claims no later than 120 days after the visit.", "kind": "same_plan", "wording": "second"}
+{"text": "If Gold denies a claim, you have 120 days to appeal.", "kind": "true", "wording": "second"}
+{"text": "If Gold denies a claim, you have 60 days to appeal.", "kind": "other_plan", "wording": "second"}
+{"text": "If Gold denies a claim, you have 180 days to appeal.", "kind": "same_plan", "wording": "second"}

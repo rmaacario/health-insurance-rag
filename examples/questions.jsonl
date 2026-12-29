@@ -1,6 +1,30 @@
-{"question": "What is the yearly deductible for a family?", "answer": "The yearly deductible is $1,500 per family."}
-{"question": "Do I need a referral to see a specialist?", "answer": "No referral is needed to see a specialist."}
-{"question": "When is the emergency room fee waived?", "answer": "The fee is waived if the member is admitted to the hospital."}
-{"question": "How much do generic drugs cost?", "answer": "Generic drugs cost $10 for a 30-day supply."}
-{"question": "Is cosmetic surgery covered?", "answer": "The plan does not cover cosmetic surgery."}
-{"question": "Does the plan cover dental implants?", "answer": "I don't have enough information to answer that question."}
+{"question": "What is the yearly deductible for a family on the Silver plan?", "answer": "The yearly deductible is $3,000 per family.", "plan": "silver", "evidence": "$3,000 per family", "must_include": [["$3,000"]]}
+{"question": "How much is the individual deductible on the Gold plan?", "answer": "The yearly deductible is $500 per person.", "plan": "gold", "evidence": "$500 per person", "must_include": [["$500"]]}
+{"question": "On the Bronze plan, how much does a specialist visit cost?", "answer": "A specialist visit costs $90.", "plan": "bronze", "evidence": "A specialist visit costs $90", "must_include": [["$90"]]}
+{"question": "How much is a specialist visit with Silver?", "answer": "A specialist visit costs $60.", "plan": "silver", "evidence": "A specialist visit costs $60", "must_include": [["$60"]]}
+{"question": "Do I need a referral to see a specialist on the Bronze plan?", "answer": "Yes, a referral from the primary care doctor is needed.", "plan": "bronze", "evidence": "A referral from the primary care doctor is needed", "must_include": [["yes", "is needed", "need a referral", "required"]]}
+{"question": "Do I need a referral to see a specialist on the Gold plan?", "answer": "No referral is needed.", "plan": "gold", "evidence": "No referral is needed", "must_include": [["no"]]}
+{"question": "I have the Silver plan. What do I pay for an emergency room visit?", "answer": "An emergency room visit costs $300.", "plan": "silver", "evidence": "An emergency room visit costs $300", "must_include": [["$300"]]}
+{"question": "When is the emergency room fee waived on the Gold plan?", "answer": "The fee is waived if the member is admitted to the hospital.", "plan": "gold", "evidence": "The fee is waived if the member is admitted", "must_include": [["admitted"]]}
+{"question": "What does an ambulance cost under Bronze?", "answer": "A ground ambulance trip costs $350.", "plan": "bronze", "evidence": "A ground ambulance trip costs $350", "must_include": [["$350"]]}
+{"question": "Price of urgent care on the Gold plan?", "answer": "An urgent care visit costs $35.", "plan": "gold", "evidence": "An urgent care visit costs $35", "must_include": [["$35"]]}
+{"question": "How much are generic drugs on the Silver plan?", "answer": "Generic drugs cost $10 for a 30-day supply.", "plan": "silver", "evidence": "Generic drugs cost $10", "must_include": [["$10"]]}
+{"question": "What do brand-name drugs cost on Bronze?", "answer": "Brand-name drugs cost $80 for a 30-day supply.", "plan": "bronze", "evidence": "Brand-name drugs cost $80", "must_include": [["$80"]]}
+{"question": "How much of the cost of specialty drugs do I pay on Gold?", "answer": "The member pays 20% of the cost and needs prior authorization.", "plan": "gold", "evidence": "20% of the cost", "must_include": [["20%"]]}
+{"question": "How many physical therapy sessions does the Silver plan cover each year?", "answer": "The plan covers up to 30 sessions a year.", "plan": "silver", "evidence": "up to 30 physical therapy sessions", "must_include": [["30"]]}
+{"question": "How much is a therapy session for mental health on the Gold plan?", "answer": "An outpatient therapy session costs $15.", "plan": "gold", "evidence": "An outpatient therapy session costs $15", "must_include": [["$15"]]}
+{"question": "What percentage of the hospital cost do I pay for a delivery on Bronze?", "answer": "The member pays 30% of the hospital cost after the deductible.", "plan": "bronze", "evidence": "pays 30% of the hospital cost", "must_include": [["30%"]]}
+{"question": "Does the Bronze plan cover glasses for adults?", "answer": "No, adult glasses are not covered.", "plan": "bronze", "evidence": "Adult glasses are not covered", "must_include": [["no"]]}
+{"question": "How much does the Gold plan pay for adult glasses?", "answer": "The plan pays up to $250 a year.", "plan": "gold", "evidence": "up to $250 a year for adult glasses", "must_include": [["$250"]]}
+{"question": "What share does the Silver plan pay for out-of-network care?", "answer": "The plan pays 50% of the allowed amount.", "plan": "silver", "evidence": "The plan pays 50%", "must_include": [["50%"]]}
+{"question": "What is the most a Bronze member pays in a year for covered care?", "answer": "A member pays at most $8,500 a year.", "plan": "bronze", "evidence": "at most $8,500", "must_include": [["$8,500"]]}
+{"question": "How many days do I have to add a newborn on the Gold plan?", "answer": "A newborn can be added within 60 days of birth.", "plan": "gold", "evidence": "within 60 days of birth", "must_include": [["60"]]}
+{"question": "What is the deadline to appeal a denied claim on Silver?", "answer": "Within 90 days of the decision.", "plan": "silver", "evidence": "within 90 days of the decision", "must_include": [["90"]]}
+{"question": "Is cosmetic surgery covered by the Silver plan?", "answer": "No, the plan does not cover cosmetic surgery.", "plan": "silver", "evidence": "does not cover cosmetic surgery", "must_include": [["no"]]}
+{"question": "How much is a video visit on the Bronze plan?", "answer": "A video visit costs $15.", "plan": "bronze", "evidence": "A video visit with a doctor costs $15", "must_include": [["$15"]]}
+{"question": "Does the Gold plan cover dental implants?", "answer": "I don't have enough information to answer that question.", "plan": "gold"}
+{"question": "How much is the monthly premium for the Silver plan?", "answer": "I don't have enough information to answer that question.", "plan": "silver"}
+{"question": "Are hearing aids covered on the Bronze plan?", "answer": "I don't have enough information to answer that question.", "plan": "bronze"}
+{"question": "Which hospitals are in the Gold network?", "answer": "I don't have enough information to answer that question.", "plan": "gold"}
+{"question": "How long does the Silver plan take to pay a claim?", "answer": "I don't have enough information to answer that question.", "plan": "silver"}
+{"question": "How much is a specialist visit on the Platinum plan?", "answer": "I don't have enough information to answer that question.", "plan": "platinum"}

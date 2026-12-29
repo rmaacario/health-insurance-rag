@@ -1,0 +1,28 @@
+{"source": "71-005.pdf", "question": "How much is a visit to a preferred specialist on the Standard Option?", "must_include": [["$40"]]}
+{"source": "71-005.pdf", "question": "How much is a visit to a preferred specialist on the Basic Option?", "must_include": [["$50"]]}
+{"source": "71-005.pdf", "question": "How much do I pay for a preferred primary care visit on the Basic Option?", "must_include": [["$35"]]}
+{"source": "71-005.pdf", "question": "What is the calendar year deductible per person on the Standard Option?", "must_include": [["$500"]]}
+{"source": "71-005.pdf", "question": "Does the Basic Option have a deductible?", "must_include": [["no"]]}
+{"source": "71-005.pdf", "question": "What do I pay for an inpatient stay at a preferred hospital on the Standard Option?", "must_include": [["$450"]]}
+{"source": "71-005.pdf", "question": "What do I pay for an inpatient stay at a preferred hospital on the Basic Option?", "must_include": [["$500"], ["$3,500"]]}
+{"source": "71-005.pdf", "question": "How much is a preferred urgent care visit for an accidental injury on the Basic Option?", "must_include": [["$50"]]}
+{"source": "71-005.pdf", "question": "How much does the emergency room cost after an accident on the Basic Option?", "must_include": [["$500"]]}
+{"source": "71-005.pdf", "question": "How much is a ground ambulance for a medical emergency on the Standard Option?", "must_include": [["$100"]]}
+{"source": "71-005.pdf", "question": "How much do I pay for generic drugs at a preferred retail pharmacy on the Basic Option?", "must_include": [["$15"]]}
+{"source": "71-005.pdf", "question": "Can I use a non-preferred provider with the Basic Option?", "must_include": [["no", "exceptions", "must use preferred"]]}
+{"source": "71-005.pdf", "question": "Does the plan pay for pet insurance?"}
+{"source": "71-005.pdf", "question": "How much is a specialist visit on the Platinum Option?"}
+{"source": "71-006.pdf", "question": "How much is an in-network specialist visit on the High Option?", "must_include": [["$45"]]}
+{"source": "71-006.pdf", "question": "How much is an in-network specialist visit on the Standard Option?", "must_include": [["$50"]]}
+{"source": "71-006.pdf", "question": "How much is an in-network primary care visit on the High Option?", "must_include": [["$30"]]}
+{"source": "71-006.pdf", "question": "What do I pay for an in-network hospital stay on the High Option?", "must_include": [["$200"], ["20%"]]}
+{"source": "71-006.pdf", "question": "What do I pay for an in-network hospital stay on the Standard Option?", "must_include": [["25%"]]}
+{"source": "71-006.pdf", "question": "How much is a generic drug at a network retail pharmacy on the High Option?", "must_include": [["$10"]]}
+{"source": "71-006.pdf", "question": "How much do preferred brand drugs cost at a network retail pharmacy on the Standard Option?", "must_include": [["40%"], ["$350"]]}
+{"source": "71-006.pdf", "question": "How much are generic drugs by mail order on the High Option?", "must_include": [["$25"]]}
+{"source": "71-006.pdf", "question": "What is the most a Self Only member pays per year in-network on the High Option?", "must_include": [["$7,500"]]}
+{"source": "71-006.pdf", "question": "What is the most a Self Only member pays per year in-network on the Standard Option?", "must_include": [["$8,000"]]}
+{"source": "71-006.pdf", "question": "What do I pay for emergency care on the Standard Option?", "must_include": [["35%"]]}
+{"source": "71-006.pdf", "question": "What is the in-network deductible for Self Only on the High Option?", "must_include": [["$500"]]}
+{"source": "71-006.pdf", "question": "How much does the plan pay for veterinary care?"}
+{"source": "71-006.pdf", "question": "How much is a specialist visit on the Bronze Option?"}
