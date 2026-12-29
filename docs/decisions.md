@@ -6,7 +6,7 @@ I built the first version of this assistant in January 2026. In December I clean
 
 The test uses three made-up plans that look alike, Bronze, Silver and Gold, with different prices. It has 30 questions: 24 have an answer in the plans and 6 do not.
 
-- It gave a value from another plan eight times. It said that Bronze pays $250 for glasses, which is the Gold value, and Bronze does not cover them. Only 3 of the 9 passages named their plan. A second run had the same eight mistakes. With the settings of my January report (all-MiniLM-L6-v2 and 7 passages) there were five.
+- It gave a value from another plan eight times. It said that Bronze pays $250 for glasses, which is the Gold value, and Bronze does not cover them. Only 3 of the 9 passages named their plan. A second run had the same eight mistakes. With other settings (all-MiniLM-L6-v2 and 7 passages) there were five.
 - The page showed "Grounded ✅" next to every answer. That value was fixed in the code, so it was there for the wrong ones too.
 - The December version, before the changes below, gave a value from another plan three times, and five times said it did not know although the answer was in the plan.
 - The score I used to measure quality compared how similar two texts are. "A visit costs $60" and "a visit costs $90" are almost the same text, so it accepted most wrong prices.
