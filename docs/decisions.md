@@ -27,6 +27,8 @@ The test uses three made-up plans that look alike, Bronze, Silver and Gold, with
 
 **It tries again with other words.** Members say "family plan" and the document says "Self and Family". If there is no answer, the model rewrites the question in the words of a plan document, and the search runs again. This takes up to two more calls, so it runs only when the first try fails.
 
+**It can reply to small talk.** People write "hi" or ask about something else. In that same step, the model can write a short reply instead of a new search. It does not see the plans there, and a reply with a number is not shown, because it could pass for a price.
+
 **It always shows something useful.** If it cannot confirm an answer, or the model is down or over its limit, it shows the closest parts of the plan with their pages. Before, the reader got only an error.
 
 **It says when the plan disagrees with itself.** If two sentences give different prices for the same service, it gives neither as the answer. It shows both passages and tells the reader to ask a representative.

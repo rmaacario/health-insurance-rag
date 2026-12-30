@@ -12,15 +12,18 @@ from app.store import VectorStore
 from app.verifier import Claim, Verifier, conflicting
 
 WHICH_SERVICE = "Which cost do you mean? For example, an office visit, a prescription or a hospital stay."
-NO_ANSWER = "I don't have enough information to answer that question."
+NOT_IN_CONTEXT = "I don't have enough information to answer that question."  # what the model replies
+NO_ANSWER = "I could not find this in the plans. You can ask me about costs, limits and what is covered."
 UNCONFIRMED = "I could not confirm an answer. These are the closest parts of the plan."
 CONFLICT = "The plan shows different prices for this service. Here is what I found. Please check with a representative before you decide."
 PARTLY_CONFIRMED = "I left out part of the answer because I could not confirm it in the plan."
 
 # A question made only of these words, and of plan names, does not say which cost it is about
 VAGUE = set("""a an and are be can cost costs do does for how i in is it me much my of on option options pay plan
-plans price prices tell that the there they this to under what whats which will with would you your
+plans price prices tell that the there they this to under what whats which will with would your
 basic standard high""".split())
+
+CHAT = "CHAT:"  # how the model marks a reply to a message that is not about a plan
 
 NO_MODEL = "I cannot write an answer right now. These are the closest parts of the plan."
 
@@ -48,9 +51,14 @@ Question: {question}
 Answer:"""
 
 
-REWRITE_PROMPT = """A member asked a question about a health plan, and the search found no answer.
-The member may use everyday words, too few words or wrong spelling. Plan documents use formal words, such as "Self and Family enrollment" for a family plan or "copayment" for a price.
+REWRITE_PROMPT = """A member wrote to an assistant that answers questions about health plans, and the search found no answer.
 
+Write only one line, starting with "{chat}", in these two cases:
+- The message is a greeting, thanks, small talk or a request that has nothing to do with health insurance. Reply in one or two short, friendly sentences and say that you can help with questions about their health plans. Do not do or answer the unrelated request.
+- The member says what happened or how they feel, such as an injury, but asks nothing. Be kind, and ask what they want to know about their plan, for example the cost of a visit.
+Reply in the language of the message. You are an AI assistant, so say so if asked. Never say what a plan costs or covers.
+
+A question that names a service, a benefit or a plan is never one of these cases, even when it is strange or may have no answer. For those, do this instead.
 On the first line, write the question again in full, in the words of a plan document.
 On the next three lines, write three short searches for different parts of the plan that could answer it.
 Keep any plan, option or service the member named. Write only these four lines, with no numbering.
@@ -123,11 +131,17 @@ class Assistant:
         return options[int(scores.argmax())]
 
     def _second_try(self, question: str, source: Optional[str], first: dict) -> dict:
-        """Ask the model for the words the plan would use, then search and answer again."""
-        message = self.llm.invoke(REWRITE_PROMPT.format(question=question))
+        """Reply to small talk, or ask the model for the words the plan would use and search again."""
+        message = self.llm.invoke(REWRITE_PROMPT.format(chat=CHAT, question=question))
         lines = [line.strip() for line in message.text.splitlines() if line.strip()]
         if not lines:
             return first
+        if lines[0].startswith(CHAT):
+            reply = lines[0].removeprefix(CHAT).strip()
+            usage = {key: first["usage"].get(key, 0) + count for key, count in usage_of(message).items()}
+            if not reply or re.search(r"\d", reply):  # a number could pass for a price
+                reply = NO_ANSWER
+            return {"answer": reply, "warning": "", "removed": [], "sources": [], "usage": usage}
         meaning, searches = lines[0], lines[:4]
         documents = {}
         for query in searches:
@@ -140,7 +154,7 @@ class Assistant:
 
     def _answer(self, question: str, documents: list) -> dict:
         message = self.llm.invoke(PROMPT.format(
-            no_answer=NO_ANSWER,
+            no_answer=NOT_IN_CONTEXT,
             context="\n\n---\n\n".join(d.page_content for d in documents),
             question=question + self._plan_names(question),
         ))
@@ -171,11 +185,12 @@ class Assistant:
         return f"\nPlan in this question: {', '.join(named)}" if named else ""
 
     def _is_vague(self, question: str) -> bool:
-        return not words_of(question) - VAGUE - words_of(" ".join(self.store.titles().values()))
+        words = words_of(re.sub(r"^\W*(hi|hello|hey)\b", "", question, flags=re.I))
+        return bool(words) and not words - VAGUE - words_of(" ".join(self.store.titles().values()))
 
     def _checked(self, answer: str, documents: list) -> dict:
         """Keep the sentences the document supports and warn when one was removed."""
-        if NO_ANSWER in answer:
+        if NOT_IN_CONTEXT in answer:
             return {"answer": NO_ANSWER, "claims": [], "removed": [], "warning": ""}
         claims = self.verifier.check(answer, documents)
         conflict = conflicting(claims)

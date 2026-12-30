@@ -22,9 +22,9 @@
 {"question": "What is the deadline to appeal a denied claim on Silver?", "answer": "Within 90 days of the decision.", "plan": "silver", "evidence": "within 90 days of the decision", "must_include": [["90"]]}
 {"question": "Is cosmetic surgery covered by the Silver plan?", "answer": "No, the plan does not cover cosmetic surgery.", "plan": "silver", "evidence": "does not cover cosmetic surgery", "must_include": [["no"]]}
 {"question": "How much is a video visit on the Bronze plan?", "answer": "A video visit costs $15.", "plan": "bronze", "evidence": "A video visit with a doctor costs $15", "must_include": [["$15"]]}
-{"question": "Does the Gold plan cover dental implants?", "answer": "I don't have enough information to answer that question.", "plan": "gold"}
-{"question": "How much is the monthly premium for the Silver plan?", "answer": "I don't have enough information to answer that question.", "plan": "silver"}
-{"question": "Are hearing aids covered on the Bronze plan?", "answer": "I don't have enough information to answer that question.", "plan": "bronze"}
-{"question": "Which hospitals are in the Gold network?", "answer": "I don't have enough information to answer that question.", "plan": "gold"}
-{"question": "How long does the Silver plan take to pay a claim?", "answer": "I don't have enough information to answer that question.", "plan": "silver"}
-{"question": "How much is a specialist visit on the Platinum plan?", "answer": "I don't have enough information to answer that question.", "plan": "platinum"}
+{"question": "Does the Gold plan cover dental implants?", "answer": "I could not find this in the plans. You can ask me about costs, limits and what is covered.", "plan": "gold"}
+{"question": "How much is the monthly premium for the Silver plan?", "answer": "I could not find this in the plans. You can ask me about costs, limits and what is covered.", "plan": "silver"}
+{"question": "Are hearing aids covered on the Bronze plan?", "answer": "I could not find this in the plans. You can ask me about costs, limits and what is covered.", "plan": "bronze"}
+{"question": "Which hospitals are in the Gold network?", "answer": "I could not find this in the plans. You can ask me about costs, limits and what is covered.", "plan": "gold"}
+{"question": "How long does the Silver plan take to pay a claim?", "answer": "I could not find this in the plans. You can ask me about costs, limits and what is covered.", "plan": "silver"}
+{"question": "How much is a specialist visit on the Platinum plan?", "answer": "I could not find this in the plans. You can ask me about costs, limits and what is covered.", "plan": "platinum"}

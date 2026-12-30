@@ -13,7 +13,9 @@ from langchain_openai import ChatOpenAI
 
 import app.main as main
 from app import config, evaluate, limits
-from app.assistant import CONFLICT, NO_ANSWER, NO_MODEL, PARTLY_CONFIRMED, UNCONFIRMED, WHICH_SERVICE, Assistant
+from app.assistant import (
+    CONFLICT, NO_ANSWER, NO_MODEL, NOT_IN_CONTEXT, PARTLY_CONFIRMED, UNCONFIRMED, WHICH_SERVICE, Assistant,
+)
 from app.chunker import chunk_plan, split_sentences
 from app.keywords import KeywordIndex, spell_out
 from app.llm import build_llm
@@ -202,17 +204,33 @@ def test_pages_and_samples(client):
 
 
 def test_no_answer_has_no_claims(tmp_path, monkeypatch):
-    client = make_client(tmp_path, monkeypatch, FakeLLM(NO_ANSWER))
+    client = make_client(tmp_path, monkeypatch, FakeLLM(NOT_IN_CONTEXT))
     upload(client)
     result = client.post("/query", json={"question": "Dental?"}).json()
     assert result["answer"] == NO_ANSWER and result["claims"] == [] and not result["warning"]
 
 
-def test_missing_detail_becomes_a_question(tmp_path, monkeypatch):
+@pytest.mark.parametrize("question", ["How much is it?", "Hi, how much is it?"])
+def test_missing_detail_becomes_a_question(tmp_path, monkeypatch, question):
     client = make_client(tmp_path, monkeypatch, FakeLLM(ANSWER))
     upload(client)
-    result = client.post("/query", json={"question": "How much is it?"}).json()
+    result = client.post("/query", json={"question": question}).json()
     assert result["needs_detail"] and result["answer"] == WHICH_SERVICE
+
+
+@pytest.mark.parametrize("reply, shown", [
+    ("CHAT: Hello! Ask me about your plans.", "Hello! Ask me about your plans."),
+    ("CHAT: Hello! A visit costs $5.", NO_ANSWER),
+])
+def test_small_talk_gets_a_reply_without_prices(tmp_path, monkeypatch, reply, shown):
+    class Model(FakeLLM):
+        def invoke(self, prompt):
+            return AIMessage(reply if "small talk" in prompt else NOT_IN_CONTEXT)
+
+    client = make_client(tmp_path, monkeypatch, Model(ANSWER))
+    upload(client)
+    result = client.post("/query", json={"question": "Hi"}).json()
+    assert result["answer"] == shown and not result["claims"] and not result["sources"]
 
 
 def test_a_chosen_plan_limits_the_search(client):
@@ -330,9 +348,9 @@ def test_a_question_without_an_answer_is_rewritten_once(tmp_path):
 
         def invoke(self, prompt):
             self.prompts.append(prompt)
-            if prompt.startswith("A member asked"):
+            if prompt.startswith("A member wrote"):
                 return AIMessage("How much is a specialist visit?\nspecialist visit")
-            return AIMessage(ANSWER if "probably means" in prompt else NO_ANSWER)
+            return AIMessage(ANSWER if "probably means" in prompt else NOT_IN_CONTEXT)
 
     store = VectorStore(str(tmp_path), DeterministicFakeEmbedding(size=32), Reranker(FakeRanker()))
     store.add(chunk_plan(read_pdf(SILVER), "silver.pdf"))
